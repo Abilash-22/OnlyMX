@@ -1,3 +1,9 @@
+## [3.1.0-dev.11](https://github.com/ginDoki19/GinArena-patch/compare/v3.1.0-dev.10...v3.1.0-dev.11) (2026-12-20)
+
+### 🐛 Bug Fixes
+
+* include FalconCast in MPP description ([964833a](https://github.com/ginDoki19/GinArena-patch/commit/964833a07e383886420052bd470866bdf04b7da1))
+
 ## [3.1.0-dev.10](https://github.com/ginDoki19/GinArena-patch/compare/v3.1.0-dev.9...v3.1.0-dev.10) (2026-12-20)
 
 ### ✨ New Features
