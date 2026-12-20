@@ -1,3 +1,26 @@
+## [3.1.0](https://github.com/ginDoki19/GinArena-patch/compare/v3.0.0...v3.1.0) (2026-12-20)
+
+### 🐛 Bug Fixes
+
+* include FalconCast in MPP description ([964833a](https://github.com/ginDoki19/GinArena-patch/commit/964833a07e383886420052bd470866bdf04b7da1))
+* **wps:** clarify WPS patch cards and options ([55eb551](https://github.com/ginDoki19/GinArena-patch/commit/55eb551f549b6d7bbefb2558261b56248b3a8500))
+
+### ✨ New Features
+
+* **ak47:** list AK47 Sports patches in the catalog ([88fca42](https://github.com/ginDoki19/GinArena-patch/commit/88fca425076a737d380bd7935471142e8c9c7986))
+* **cricpk:** support CricPK TV 2.5 build 8 ([d8f7691](https://github.com/ginDoki19/GinArena-patch/commit/d8f76917c2f91e8a641de8344fbfdf349cda79a5))
+* **falconcast:** add 4.3.4 patch suite ([f8a411c](https://github.com/ginDoki19/GinArena-patch/commit/f8a411c5fbd9b4b1a043554217ddc36067db6012))
+* **livxow:** add four-patch set with TV remote and promo marquee hide ([44ed5bd](https://github.com/ginDoki19/GinArena-patch/commit/44ed5bdc666f3ff996021560bb967baee0bb52e3))
+* **playz:** add Clear search on navigation for 2.6 ([e310fd2](https://github.com/ginDoki19/GinArena-patch/commit/e310fd293e2d73bfccc8a02419a76244966fb3ee))
+* **playz:** add Hide playback controls at stream open for 2.6 ([446c5ce](https://github.com/ginDoki19/GinArena-patch/commit/446c5cec639ec258113ce96e9da99b9e8902c390))
+* **playz:** add Pin favourite categories to the top for 2.6 ([24d8b33](https://github.com/ginDoki19/GinArena-patch/commit/24d8b33c2f7289ae3bbd86b86bb483b1b6dcfd94))
+* **playz:** support PlayZ TV 2.6 (build 10) ([2049088](https://github.com/ginDoki19/GinArena-patch/commit/20490884e6940b68a76e4678b485b9ba7bb581a0))
+* **tflix:** add TFLIX 4.0 patches ([7240aa4](https://github.com/ginDoki19/GinArena-patch/commit/7240aa43a9041a2b7c2b87a97d9612dd7e06961c))
+
+### 🚀 Updated App Support
+
+* **playz:** drop 2.5 — PlayZ is 2.6 with Remove ads & restrictions only ([d1d9aec](https://github.com/ginDoki19/GinArena-patch/commit/d1d9aec141b21652a18778a8752063c804319f9e))
+
 ## [3.1.0-dev.12](https://github.com/ginDoki19/GinArena-patch/compare/v3.1.0-dev.11...v3.1.0-dev.12) (2026-12-20)
 
 ### ✨ New Features
