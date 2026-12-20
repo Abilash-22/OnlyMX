@@ -1,3 +1,9 @@
+## [3.1.0-dev.10](https://github.com/ginDoki19/GinArena-patch/compare/v3.1.0-dev.9...v3.1.0-dev.10) (2026-12-20)
+
+### ✨ New Features
+
+* **falconcast:** add 4.3.4 patch suite ([f8a411c](https://github.com/ginDoki19/GinArena-patch/commit/f8a411c5fbd9b4b1a043554217ddc36067db6012))
+
 ## [3.1.0-dev.9](https://github.com/ginDoki19/GinArena-patch/compare/v3.1.0-dev.8...v3.1.0-dev.9) (2026-12-19)
 
 ### ✨ New Features

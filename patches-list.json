@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "3.1.0-dev.9",
+  "version": "3.1.0-dev.10",
   "patches": [
     {
       "name": "AdBlocker turbo & userscript bundle",
@@ -578,6 +578,40 @@
       ]
     },
     {
+      "name": "Hide FalconCast logo in player",
+      "description": "Hides the FalconCast icon watermark in the player without changing the app icon or other layouts.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.falconnew.live",
+          "name": "FalconCast",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#1596FF",
+          "signatures": [
+            "7859132d7a4b8162405f6d94d4e2582a478137b83a76a34b029612e9f5e5e00c"
+          ],
+          "formFactor": null,
+          "targets": [
+            {
+              "version": "4.3.4",
+              "versionCodes": {
+                "ARM64_V8A": 14,
+                "ARMEABI_V7A": 14,
+                "X86_64": 14,
+                "X86": 14
+              },
+              "isExperimental": false,
+              "minSdk": 23,
+              "description": "Universal APK (arm64-v8a / armeabi-v7a / x86 / x86_64, Android 6.0+), build 14"
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Hide playback controls at stream open",
       "description": "Keeps playback controls hidden when a stream opens or the player switches between embedded and fullscreen. The controls remain available.",
       "default": true,
@@ -741,6 +775,40 @@
               "isExperimental": false,
               "minSdk": 23,
               "description": "Universal APK (arm64-v8a / armeabi-v7a / x86 / x86_64, Android 6.0+), build 11"
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide playback controls at stream open",
+      "description": "Disables Media3 auto-show before the first player attachment and hides at stream start, fullscreen changes, and PiP return. Controls remain user-accessible.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.falconnew.live",
+          "name": "FalconCast",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#1596FF",
+          "signatures": [
+            "7859132d7a4b8162405f6d94d4e2582a478137b83a76a34b029612e9f5e5e00c"
+          ],
+          "formFactor": null,
+          "targets": [
+            {
+              "version": "4.3.4",
+              "versionCodes": {
+                "ARM64_V8A": 14,
+                "ARMEABI_V7A": 14,
+                "X86_64": 14,
+                "X86": 14
+              },
+              "isExperimental": false,
+              "minSdk": 23,
+              "description": "Universal APK (arm64-v8a / armeabi-v7a / x86 / x86_64, Android 6.0+), build 14"
             }
           ]
         }
@@ -1181,6 +1249,40 @@
               "isExperimental": false,
               "minSdk": 24,
               "description": "Universal APKM (160-640 dpi, Android 7.0+), build 30257"
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Pin FalconCast categories",
+      "description": "Long-press a category to pin it, move it, or unpin it. The order is saved.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.falconnew.live",
+          "name": "FalconCast",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#1596FF",
+          "signatures": [
+            "7859132d7a4b8162405f6d94d4e2582a478137b83a76a34b029612e9f5e5e00c"
+          ],
+          "formFactor": null,
+          "targets": [
+            {
+              "version": "4.3.4",
+              "versionCodes": {
+                "ARM64_V8A": 14,
+                "ARMEABI_V7A": 14,
+                "X86_64": 14,
+                "X86": 14
+              },
+              "isExperimental": false,
+              "minSdk": 23,
+              "description": "Universal APK (arm64-v8a / armeabi-v7a / x86 / x86_64, Android 6.0+), build 14"
             }
           ]
         }
@@ -2002,6 +2104,86 @@
           "key": "stripNativeAndTelemetryBloat",
           "title": "Strip native & telemetry bloat",
           "description": "Removes selected native libraries and telemetry components. Firebase providers remain for compatibility.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Remove ads & restrictions",
+      "description": "Removes FalconCast ad and promo surfaces, with optional notification, update, environment-check, and native/telemetry controls.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.falconnew.live",
+          "name": "FalconCast",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#1596FF",
+          "signatures": [
+            "7859132d7a4b8162405f6d94d4e2582a478137b83a76a34b029612e9f5e5e00c"
+          ],
+          "formFactor": null,
+          "targets": [
+            {
+              "version": "4.3.4",
+              "versionCodes": {
+                "ARM64_V8A": 14,
+                "ARMEABI_V7A": 14,
+                "X86_64": 14,
+                "X86": 14
+              },
+              "isExperimental": false,
+              "minSdk": 23,
+              "description": "Universal APK (arm64-v8a / armeabi-v7a / x86 / x86_64, Android 6.0+), build 14"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "hidePromoMarquee",
+          "title": "Hide promo announcement bar",
+          "description": "Clears the configured announcement and hides the Player and event-feed message cards.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": true,
+          "values": null
+        },
+        {
+          "key": "removePushNotifications",
+          "title": "Remove push notifications",
+          "description": "Disables FalconCast push delivery and removes its notification prompt and app push entry point.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": true,
+          "values": null
+        },
+        {
+          "key": "bypassUpdateGate",
+          "title": "Bypass update & force-update screen",
+          "description": "Skips the server-version update screen on startup; app content and network requests are retained.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": true,
+          "values": null
+        },
+        {
+          "key": "bypassEnvironmentChecks",
+          "title": "Bypass root & sniffer checks",
+          "description": "Skips the optional RootBeer request gate. The native decoder bridge also replaces its signer/tamper gate for patched-build compatibility.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "stripNativeAndTelemetryBloat",
+          "title": "Strip native & telemetry bloat",
+          "description": "Removes FalconCast's now-unused native decoder library and selected analytics/ad declarations; Firebase Remote Config remains.",
           "required": false,
           "type": "kotlin.Boolean",
           "default": false,

@@ -38,7 +38,7 @@
 The bundle summary below is refreshed automatically by the release workflow.
 
 <!-- PATCHES_START -->
-> **[v3.1.0-dev.9](https://github.com/ginDoki19/GinArena-patch/releases/tag/v3.1.0-dev.9)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;60 patches total&nbsp;&nbsp;•&nbsp;&nbsp;**[⬇️ Download patches-3.1.0-dev.9.mpp](https://github.com/ginDoki19/GinArena-patch/releases/download/v3.1.0-dev.9/patches-3.1.0-dev.9.mpp)**
+> **[v3.1.0-dev.10](https://github.com/ginDoki19/GinArena-patch/releases/tag/v3.1.0-dev.10)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;64 patches total&nbsp;&nbsp;•&nbsp;&nbsp;**[⬇️ Download patches-3.1.0-dev.10.mpp](https://github.com/ginDoki19/GinArena-patch/releases/download/v3.1.0-dev.10/patches-3.1.0-dev.10.mpp)**
 <details>
 <summary>📦 1DM&nbsp;&nbsp;•&nbsp;&nbsp;5 patches</summary>
 <br>
@@ -188,6 +188,25 @@ The bundle summary below is refreshed automatically by the release workflow.
 | [Google sign-in through MicroG RE](#google-sign-in-through-microg-re) | Enables Google sign-in in WPS through MicroG RE. A Google account is required. | • Use WPS identity for sign-in<br>• Route Google services through MicroG<br>• Enable Google services availability<br>• Route notifications through MicroG<br>• Allow WPS to find MicroG |
 | [Reduce WPS ad and promo clutter](#reduce-wps-ad-and-promo-clutter) | Optional controls to block ads and hide upgrade promotions in WPS Office 26.11.2. Sign-in and premium access remain separate. | • Block ads<br>• Hide storage and export prompts<br>• Hide Me-tab campaigns<br>• Hide Pro+ promotions |
 | [Unlock premium features](#unlock-premium-features) | Unlocks selected premium tools and hides related upgrade prompts. Sign in to WPS first. | • Unlock premium tools<br>• Show a Pro account<br>• Open Pro menus<br>• Pass ownership checks<br>• Remove ads<br>• Hide membership popup<br>• Hide tool-page upgrade banner<br>• Unlock scan editor tools<br>• Unlock premium scan effects<br>• Limit AI premium access<br>• Skip the ad check<br>• Use stock identity for analytics |
+
+</details>
+
+<details>
+<summary>📦 FalconCast&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 4.3.4 |
+| :---: |
+| Universal APK (arm64-v8a / armeabi-v7a / x86 / x86_64, Android 6.0+), build 14 |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Hide FalconCast logo in player](#hide-falconcast-logo-in-player) | Hides the FalconCast icon watermark in the player without changing the app icon or other layouts. |  |
+| [Hide playback controls at stream open](#hide-playback-controls-at-stream-open-falconcast) | Disables Media3 auto-show before the first player attachment and hides at stream start, fullscreen changes, and PiP return. Controls remain user-accessible. |  |
+| [Pin FalconCast categories](#pin-falconcast-categories) | Long-press a category to pin it, move it, or unpin it. The order is saved. |  |
+| [Remove ads & restrictions](#remove-ads--restrictions-falconcast) | Removes FalconCast ad and promo surfaces, with optional notification, update, environment-check, and native/telemetry controls. | • Hide promo announcement bar<br>• Remove push notifications<br>• Bypass update & force-update screen<br>• Bypass root & sniffer checks<br>• Strip native & telemetry bloat |
 
 </details>
 

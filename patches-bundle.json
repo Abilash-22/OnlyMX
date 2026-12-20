@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-19T15:52:29",
-  "description": "## [3.1.0-dev.9](https://github.com/ginDoki19/GinArena-patch/compare/v3.1.0-dev.8...v3.1.0-dev.9) (2026-12-19)\n\n### ✨ New Features\n\n* **ak47:** list AK47 Sports patches in the catalog ([88fca42](https://github.com/ginDoki19/GinArena-patch/commit/88fca425076a737d380bd7935471142e8c9c7986))",
-  "download_url": "https://github.com/ginDoki19/GinArena-patch/releases/download/v3.1.0-dev.9/patches-3.1.0-dev.9.mpp",
+  "created_at": "2026-12-20T04:03:34",
+  "description": "## [3.1.0-dev.10](https://github.com/ginDoki19/GinArena-patch/compare/v3.1.0-dev.9...v3.1.0-dev.10) (2026-12-20)\n\n### ✨ New Features\n\n* **falconcast:** add 4.3.4 patch suite ([f8a411c](https://github.com/ginDoki19/GinArena-patch/commit/f8a411c5fbd9b4b1a043554217ddc36067db6012))",
+  "download_url": "https://github.com/ginDoki19/GinArena-patch/releases/download/v3.1.0-dev.10/patches-3.1.0-dev.10.mpp",
   "signature_download_url": "",
-  "version": "3.1.0-dev.9"
+  "version": "3.1.0-dev.10"
 }
