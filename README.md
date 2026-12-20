@@ -342,7 +342,7 @@ The bundle summary below is refreshed automatically by the release workflow.
 <!-- PATCHES_END -->
 
 <details>
-<summary><b>🗺️ Supported Apps at a Glance</b> — 16 apps, exact target builds &amp; input formats</summary>
+<summary><b>🗺️ Supported Apps at a Glance</b> — 17 apps, exact target builds &amp; input formats</summary>
 <br>
 
 | App | Package | Target Version (Build) | Input Format |
@@ -363,6 +363,7 @@ The bundle summary below is refreshed automatically by the release workflow.
 | **Playfy TV** | `com.playfy.tv` | `1.7` (`8`) | Universal APK (phone + Android TV) |
 | **LivXow** | `com.livxow.tv` | `2.5` (`7`) | Universal APK (phone + Android TV) |
 | **FCTV33** | `com.fctv77.app` | `3.0.324` (`324`) | Universal APK |
+| **FalconCast** | `com.falconnew.live` | `4.3.4` (`14`) | Universal APK (phone + Android TV) |
 
 </details>
 
@@ -430,16 +431,19 @@ The bundle summary below is refreshed automatically by the release workflow.
 <a id="pin-favourite-categories-to-the-top-livxow-android-tv"></a>
 <a id="pin-favourite-categories-to-the-top-livxow"></a>
 <a id="pin-favourite-categories-to-the-top-ak47-sports"></a>
+<a id="pin-falconcast-categories"></a>
+<a id="pin-falconcast-categories-falconcast"></a>
 
 <a id="pin-favourite-categories"></a>
 
 ### Pin favourite categories to the top
 
-*On by default* across all eight streaming apps.
+*On by default* across all nine supported streaming apps, including **FalconCast 4.3.4**.
 
 - **Pin / Unpin & Reorder:** Long-press any category to pin it to the top of the list; long-press a pinned category to reorder (`Arrange`, `Move to top`, `Move left/right`, `Move up/down` on TV; one-step move & `Unpin` on phones).
 - **Local & non-intrusive:** Order is stored locally in app preferences; nothing moves until you pin something, and stock long-press on non-category items is untouched.
-- **Shared extension:** Powered by one shared `extensions/playfy.mpe` module (`Pins`) hooked per app at patch time.
+- **Shared extension:** Powered by one shared `extensions/playfy.mpe` module (`Pins`) hooked per app at patch time; the MPE is bundled inside the MPP.
+- **FalconCast 4.3.4:** Pins categories by their exact provider API identity rather than display label, so duplicate labels stay distinct and URL/API keys are not case-folded. The profile preserves FalconCast's selector row and uses the app's list setter when reordering.
 
 <a id="clear-search-on-navigation"></a>
 
@@ -604,6 +608,33 @@ Turns free **MX Player** (`com.mxtech.videoplayer.ad`) into a lightweight local 
 | Patches | **Remove ads &amp; restrictions** plus **Hide playback controls at stream open**. Select both for the combined setup. |
 | APK SHA-256 | `7906b51574b9ca3a2d907b0fb5986d8750dab59f3eb2129d0b7df432b38ebeae` |
 | Signing Cert SHA-256 | `9ff349c0c047abd68e169980484b43926b6ff2d251a430fe44e3ae3e2930e1d2` |
+
+</details>
+
+<details>
+<summary><b>📦 FalconCast</b> (<code>4.3.4</code>, build <code>14</code>) — Ads, playback controls, logo &amp; category pinning</summary>
+<br>
+
+<a id="remove-ads--restrictions-falconcast"></a>
+<a id="hide-playback-controls-at-stream-open-falconcast"></a>
+<a id="hide-falconcast-logo-in-player"></a>
+
+**Four patches, all on by default:**
+
+- **Remove ads &amp; restrictions** suppresses FalconCast's app-controlled promo/ad surfaces and adapts the signer-bound response decoder for a re-signed build. It preserves content/config requests. Options: *on* — hide the promo announcement bar, remove push notifications, and bypass the update screen; *off* — bypass root/sniffer checks and strip selected native/telemetry components. Firebase Remote Config remains.
+- **Hide playback controls at stream open** disables Media3 auto-show before the first player attachment and hides controls at stream start, fullscreen changes, and PiP return. The controls remain available on demand.
+- **Hide FalconCast logo in player** hides only the small player watermark; the app icon and other layouts are untouched.
+- **Pin FalconCast categories** lets you long-press a category to pin it, then long-press a pinned category to move it or unpin it. The order is local. Pins use the provider's exact API identity rather than the displayed title, so duplicate labels stay distinct; the app's selector row and non-category lists keep their normal behavior. The shared `Pins` extension is bundled inside the MPP.
+
+| Field | Value |
+|---|---|
+| Package & Version | `com.falconnew.live` — **4.3.4** (build `14`, universal APK; Android 6.0+). Only this build is supported. |
+| Stock Download | [Official site](https://falconcast.to/) · [Official Telegram](https://t.me/falconcast) |
+| Patch set | Remove ads &amp; restrictions; hide playback controls at stream open; hide player logo; pin categories. |
+| APK SHA-256 | `9fe253dae3c9e123a944ed1cc4933847bded10055bb256832d4583a68d137194` |
+| Signing Cert SHA-256 | `7859132d7a4b8162405f6d94d4e2582a478137b83a76a34b029612e9f5e5e00c` |
+| Verification | Morphe loader and strict stock-APK patch application passed. The user reports successful device testing. |
+| Technical guide | [FalconCast 4.3.4 category-pinning audit](docs/falconcast-4.3.4.md) |
 
 </details>
 

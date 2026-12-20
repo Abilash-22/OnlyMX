@@ -271,7 +271,20 @@ public final class Pins {
     public static void useProfile(int which) {
         phoneColumns = PHONE_COLUMNS;
         tvColumns = TV_COLUMNS;
-        if (which == PROFILE_SKTECH) {
+        exactIdMatching = false;
+        if (which == PROFILE_FALCONCAST) {
+            // FalconCast 4.3.4 (14): q7.c is the category model. Field c is the provider API
+            // route (verified non-empty and unique in the live 54-row payload); a is the label.
+            // h7/f inherits the real ArrayList d and the app's k(List) setter from h7/b. The
+            // setter must be used on reorder because it rebuilds a null selector sentinel at the
+            // configured index. The shared base adapter also serves other model families, so the
+            // onSubmit() exact-model guard leaves those lists untouched.
+            //
+            // API routes are opaque, case-sensitive keys: label-oriented squash/heal logic must
+            // not lowercase a URL path or query and accidentally alias a distinct category.
+            app = new App("q7.c", "c", "a", "d", "u", "v", "k");
+            exactIdMatching = true;
+        } else if (which == PROFILE_SKTECH) {
             // SK Tech TV 2.8: same model (mc.b, name in `a`, logo in `b`) and the same holder
             // fields (gc.b keeps the card in `u` and the title in `v`), but the adapter was
             // merged into one multi-view-type class, g4.m, and its list lives in `g`.
@@ -376,6 +389,7 @@ public final class Pins {
     private static final int PROFILE_CREXIFY = 5;
     private static final int PROFILE_LIVXOW = 6;
     private static final int PROFILE_AK47 = 7;
+    private static final int PROFILE_FALCONCAST = 8;
 
     /**
      * Full form: also names the row holder's card and title fields.
@@ -418,6 +432,11 @@ public final class Pins {
     private static final int PHONE_COLUMNS = 4;
     private static volatile int phoneColumns = PHONE_COLUMNS;
     private static volatile int tvColumns = TV_COLUMNS;
+    /**
+     * URL/API identities are exact opaque keys, not category labels. Case-folding a URL path or
+     * query can merge two distinct endpoints, so the FalconCast profile disables label healing.
+     */
+    private static volatile boolean exactIdMatching;
 
     /**
      * ids of the pinned categories, in the order they were pinned.
@@ -674,6 +693,7 @@ public final class Pins {
     private static boolean isPinnedId(String id, Set<String> pins) {
         if (id == null || pins == null || pins.isEmpty()) return false;
         if (pins.contains(id)) return true;
+        if (exactIdMatching) return false;       // API/URL identities are byte-for-byte keys
         String k = squash(id);
         if (k.length() == 0) return false;
         for (String p : pins) {
@@ -1201,7 +1221,7 @@ public final class Pins {
      */
     private static void healPinSpelling(List list) {
         try {
-            if (list == null || list.isEmpty()) return;
+            if (exactIdMatching || list == null || list.isEmpty()) return;
             Set<String> pins = current();
             if (pins.isEmpty()) return;
             List<String> order = new ArrayList<String>(pins);
@@ -2767,8 +2787,10 @@ public final class Pins {
                 // Both setters may append a loading sentinel to their own live list. Remove only
                 // the indexed sentinel on resubmit; incoming app lists and other nulls stay intact.
                 String model = modelName();
-                String owner = "xr".equals(model) ? "qk" : "yc.b".equals(model) ? "oc.b" : null;
-                String loadingField = "xr".equals(model) ? "e" : "f";
+                String owner = "xr".equals(model) ? "qk"
+                        : "yc.b".equals(model) ? "oc.b"
+                        : "q7.c".equals(model) ? "h7.b" : null;
+                String loadingField = "xr".equals(model) || "q7.c".equals(model) ? "e" : "f";
                 if (owner != null && list == adapterList(adapter) && Class.forName(owner).isInstance(adapter)) {
                     int loading = intField(adapter, loadingField, -1);
                     if (loading >= 0 && loading < list.size() && list.get(loading) == null) {

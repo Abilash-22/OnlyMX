@@ -161,6 +161,26 @@ object Constants {
         formFactor = null
     )
 
+    /** SHA-256 of the FalconCast 4.3.4 (14) signer verified from the supplied stock APK. */
+    private const val FALCONCAST_SIGNER_SHA256 = "7859132d7a4b8162405f6d94d4e2582a478137b83a76a34b029612e9f5e5e00c"
+
+    val COMPATIBILITY_FALCONCAST = Compatibility(
+        name = "FalconCast",
+        packageName = "com.falconnew.live",
+        apkFileType = ApkFileType.APK,
+        appIconColor = 0x1596FF,
+        signatures = setOf(FALCONCAST_SIGNER_SHA256),
+        targets = listOf(
+            AppTarget(
+                version = "4.3.4",
+                versionCode = 14,
+                minSdk = 23,
+                description = "Universal APK (arm64-v8a / armeabi-v7a / x86 / x86_64, Android 6.0+), build 14"
+            )
+        ),
+        formFactor = null
+    )
+
     val COMPATIBILITY_AK47 = Compatibility(
         name = "AK47 Sports",
         packageName = "app.aksports.live",
