@@ -1,3 +1,9 @@
+## [3.1.0-dev.12](https://github.com/ginDoki19/GinArena-patch/compare/v3.1.0-dev.11...v3.1.0-dev.12) (2026-12-20)
+
+### ✨ New Features
+
+* **tflix:** add TFLIX 4.0 patches ([7240aa4](https://github.com/ginDoki19/GinArena-patch/commit/7240aa43a9041a2b7c2b87a97d9612dd7e06961c))
+
 ## [3.1.0-dev.11](https://github.com/ginDoki19/GinArena-patch/compare/v3.1.0-dev.10...v3.1.0-dev.11) (2026-12-20)
 
 ### 🐛 Bug Fixes

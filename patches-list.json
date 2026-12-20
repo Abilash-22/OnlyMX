@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "3.1.0-dev.11",
+  "version": "3.1.0-dev.12",
   "patches": [
     {
       "name": "AdBlocker turbo & userscript bundle",
@@ -952,6 +952,40 @@
       "options": []
     },
     {
+      "name": "Hide playback controls at stream open",
+      "description": "Starts streams with playback controls hidden; tap the video to show them.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.tflix.rebuilt",
+          "name": "TFLIX",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#A81878",
+          "signatures": [
+            "c3ec2135f691da1bd85cb572b6cf6add530c775d5ca997106adfbcce1607fbfa"
+          ],
+          "formFactor": null,
+          "targets": [
+            {
+              "version": "4.0",
+              "versionCodes": {
+                "ARM64_V8A": 12,
+                "ARMEABI_V7A": 12,
+                "X86_64": 12,
+                "X86": 12
+              },
+              "isExperimental": false,
+              "minSdk": 23,
+              "description": "Universal APK (arm64-v8a / armeabi-v7a / x86 / x86_64, Android 6.0+), build 12"
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Immersive playback",
       "description": "Keeps the notification and navigation bars hidden during playback — a tap only shows the playback controls — with a compact single-line scrolling (marquee) title.",
       "default": true,
@@ -1215,6 +1249,40 @@
               "isExperimental": false,
               "minSdk": 23,
               "description": "Universal APK (arm64-v8a / armeabi-v7a / x86 / x86_64, Android 6.0+), build 7"
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Improve favorites navigation",
+      "description": "Adds a Favorites back control and returns to the previous section when leaving favorites.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.tflix.rebuilt",
+          "name": "TFLIX",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#A81878",
+          "signatures": [
+            "c3ec2135f691da1bd85cb572b6cf6add530c775d5ca997106adfbcce1607fbfa"
+          ],
+          "formFactor": null,
+          "targets": [
+            {
+              "version": "4.0",
+              "versionCodes": {
+                "ARM64_V8A": 12,
+                "ARMEABI_V7A": 12,
+                "X86_64": 12,
+                "X86": 12
+              },
+              "isExperimental": false,
+              "minSdk": 23,
+              "description": "Universal APK (arm64-v8a / armeabi-v7a / x86 / x86_64, Android 6.0+), build 12"
             }
           ]
         }
@@ -2549,6 +2617,77 @@
         }
       ],
       "options": []
+    },
+    {
+      "name": "Remove sponsor ads",
+      "description": "Skips sponsor ads and offers controls for ad banners, the promo bar, update prompts, and the welcome prompt.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.tflix.rebuilt",
+          "name": "TFLIX",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#A81878",
+          "signatures": [
+            "c3ec2135f691da1bd85cb572b6cf6add530c775d5ca997106adfbcce1607fbfa"
+          ],
+          "formFactor": null,
+          "targets": [
+            {
+              "version": "4.0",
+              "versionCodes": {
+                "ARM64_V8A": 12,
+                "ARMEABI_V7A": 12,
+                "X86_64": 12,
+                "X86": 12
+              },
+              "isExperimental": false,
+              "minSdk": 23,
+              "description": "Universal APK (arm64-v8a / armeabi-v7a / x86 / x86_64, Android 6.0+), build 12"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "hideFeedBanner",
+          "title": "Hide ad banners",
+          "description": "Removes the ADVERTISEMENT / event-sponsor banner block from the feed.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": true,
+          "values": null
+        },
+        {
+          "key": "bypassForceUpdate",
+          "title": "Bypass update prompts & force-update",
+          "description": "Suppresses update dialogs and the force-update gate; update manually when desired.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": true,
+          "values": null
+        },
+        {
+          "key": "hidePromoMarquee",
+          "title": "Hide promo announcement bar",
+          "description": "Hides the scrolling website and Firestick code announcement.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": true,
+          "values": null
+        },
+        {
+          "key": "welcomePromptOffByDefault",
+          "title": "Disable welcome prompt by default",
+          "description": "Starts with the community welcome prompt off; the in-app setting can turn it back on.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": true,
+          "values": null
+        }
+      ]
     },
     {
       "name": "Remove stream ads",

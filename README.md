@@ -38,7 +38,7 @@
 The bundle summary below is refreshed automatically by the release workflow.
 
 <!-- PATCHES_START -->
-> **[v3.1.0-dev.11](https://github.com/ginDoki19/GinArena-patch/releases/tag/v3.1.0-dev.11)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;64 patches total&nbsp;&nbsp;•&nbsp;&nbsp;**[⬇️ Download patches-3.1.0-dev.11.mpp](https://github.com/ginDoki19/GinArena-patch/releases/download/v3.1.0-dev.11/patches-3.1.0-dev.11.mpp)**
+> **[v3.1.0-dev.12](https://github.com/ginDoki19/GinArena-patch/releases/tag/v3.1.0-dev.12)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;67 patches total&nbsp;&nbsp;•&nbsp;&nbsp;**[⬇️ Download patches-3.1.0-dev.12.mpp](https://github.com/ginDoki19/GinArena-patch/releases/download/v3.1.0-dev.12/patches-3.1.0-dev.12.mpp)**
 <details>
 <summary>📦 1DM&nbsp;&nbsp;•&nbsp;&nbsp;5 patches</summary>
 <br>
@@ -338,6 +338,24 @@ The bundle summary below is refreshed automatically by the release workflow.
 | [Improve Android TV playback controls](#improve-android-tv-playback-controls-sk-tech-tv) | Helps the Android TV remote reveal native playback controls and focus the seekbar when available. Live streams may not be seekable. |  |
 | [Pin favourite categories to the top](#pin-favourite-categories-to-the-top-sk-tech-tv) | Long-press categories to pin, reorder or unpin them. Your order is saved. |  |
 | [Remove ads & restrictions](#remove-ads--restrictions-sk-tech-tv) | Removes ads, tracking, and forced updates, and keeps channels working after patching. | • Remove push notifications<br>• Bypass update & force-update screen<br>• Bypass root & sniffer checks<br>• Strip native & telemetry bloat<br>• Disable WebActivity (potential ad surface)<br>• Show a marquee in the player<br>• Marquee wording |
+
+</details>
+
+<details>
+<summary>📦 TFLIX&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 4.0 |
+| :---: |
+| Universal APK (arm64-v8a / armeabi-v7a / x86 / x86_64, Android 6.0+), build 12 |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Hide playback controls at stream open](#hide-playback-controls-at-stream-open-tflix) | Starts streams with playback controls hidden; tap the video to show them. |  |
+| [Improve favorites navigation](#improve-favorites-navigation) | Adds a Favorites back control and returns to the previous section when leaving favorites. |  |
+| [Remove sponsor ads](#remove-sponsor-ads) | Skips sponsor ads and offers controls for ad banners, the promo bar, update prompts, and the welcome prompt. | • Hide ad banners<br>• Bypass update prompts & force-update<br>• Hide promo announcement bar<br>• Disable welcome prompt by default |
 
 </details>
 
