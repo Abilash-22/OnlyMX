@@ -361,7 +361,7 @@ The bundle summary below is refreshed automatically by the release workflow.
 <!-- PATCHES_END -->
 
 <details>
-<summary><b>🗺️ Supported Apps at a Glance</b> — 17 apps, exact target builds &amp; input formats</summary>
+<summary><b>🗺️ Supported Apps at a Glance</b> — 18 apps, exact target builds &amp; input formats</summary>
 <br>
 
 | App | Package | Target Version (Build) | Input Format |
@@ -383,6 +383,7 @@ The bundle summary below is refreshed automatically by the release workflow.
 | **LivXow** | `com.livxow.tv` | `2.5` (`7`) | Universal APK (phone + Android TV) |
 | **FCTV33** | `com.fctv77.app` | `3.0.324` (`324`) | Universal APK |
 | **FalconCast** | `com.falconnew.live` | `4.3.4` (`14`) | Universal APK (phone + Android TV) |
+| **TFLIX** | `com.tflix.rebuilt` | `4.0` (`12`) | Universal APK (phone + Android TV) |
 
 </details>
 
@@ -627,6 +628,39 @@ Turns free **MX Player** (`com.mxtech.videoplayer.ad`) into a lightweight local 
 | Patches | **Remove ads &amp; restrictions** plus **Hide playback controls at stream open**. Select both for the combined setup. |
 | APK SHA-256 | `7906b51574b9ca3a2d907b0fb5986d8750dab59f3eb2129d0b7df432b38ebeae` |
 | Signing Cert SHA-256 | `9ff349c0c047abd68e169980484b43926b6ff2d251a430fe44e3ae3e2930e1d2` |
+
+</details>
+
+<details>
+<summary><b>📦 TFLIX</b> (<code>4.0</code>, build <code>12</code>) — Sponsor ads, favorites &amp; playback</summary>
+<br>
+
+<a id="remove-sponsor-ads"></a>
+<a id="improve-favorites-navigation"></a>
+<a id="hide-playback-controls-at-stream-open-tflix"></a>
+
+**Three patches, all on by default:**
+
+- **Remove sponsor ads** bypasses the sponsor-visit gate and hides the feed ad banner. Its four default-on options control the feed banner, both update-prompt paths, the website/Firestick promo bar, and the community welcome prompt's default. The welcome prompt defaults to off for fresh installs; an existing preference is respected and the in-app setting can re-enable it. Community links and manual updates remain available.
+- **Improve favorites navigation** adds a focusable back control and restores the previous section when leaving favorites, preserving the existing saved favorites mechanism. The category-detail screen does not expose the Favorites star.
+- **Hide playback controls at stream open** disables Media3's automatic controller display; controls remain available on demand.
+
+**Remove sponsor ads options** (all on by default):
+
+- **Hide ad banners:** Hides the feed advertisement / sponsor banner.
+- **Bypass update prompts &amp; force-update:** Suppresses both update dialog paths and the force-update gate.
+- **Hide promo announcement bar:** Hides the scrolling website and Firestick announcement.
+- **Disable welcome prompt by default:** Defaults the welcome prompt to off without overriding a saved preference.
+
+To change patch options, patch the fresh stock APK again. Reapplying an existing patch with different options is rejected to prevent a mixed configuration.
+
+| Field | Value |
+|---|---|
+| Package &amp; version | `com.tflix.rebuilt` — **4.0** (build `12`, universal APK; Android 6.0+). Only this build is supported. |
+| Official sources | [Official site](https://tflix.vip/) · [Official Telegram](https://t.me/t24512) |
+| APK SHA-256 | `86f96a033036bf13ab83b899fa1d87e6025a857a0e7a955bac348e8d5369fdcb` |
+| Signing cert SHA-256 | `c3ec2135f691da1bd85cb572b6cf6add530c775d5ca997106adfbcce1607fbfa` |
+| Verification | Loader, APK apply, re-apply, static checks, and reported phone testing; the new welcome default and TV remote behavior still need device confirmation. |
 
 </details>
 

@@ -50,6 +50,9 @@ object Constants {
     /** SHA-256 of the official signing certificate used by AK47Sports 1.7 (8). */
     private const val AK47_SIGNER_SHA256 = "98b7f4eeb9cfc4f723d1d1fc2b210d07254e714db29f9069ccc4d4eac3b794f9"
 
+    /** SHA-256 of the official signing certificate used by TFLIX 4.0 (12). */
+    private const val TFLIX_SIGNER_SHA256 = "c3ec2135f691da1bd85cb572b6cf6add530c775d5ca997106adfbcce1607fbfa"
+
     /** SHA-256 of the official WPS Office signing certificate (CN "KSO Agent", Zhuhai Kingsoft). */
     private const val WPS_OFFICE_SIGNER_SHA256 = "643990878d3ca83952a5be5f3e58d9f8bb6cdc57bf0f228700212071c68db3d7"
 
@@ -193,6 +196,23 @@ object Constants {
                 versionCode = 8,
                 minSdk = 23,
                 description = "Universal APK (arm64-v8a / armeabi-v7a / x86 / x86_64, Android 6.0+), build 8"
+            )
+        ),
+        formFactor = null
+    )
+
+    val COMPATIBILITY_TFLIX = Compatibility(
+        name = "TFLIX",
+        packageName = "com.tflix.rebuilt",
+        apkFileType = ApkFileType.APK,
+        appIconColor = 0xA81878,
+        signatures = setOf(TFLIX_SIGNER_SHA256),
+        targets = listOf(
+            AppTarget(
+                version = "4.0",
+                versionCode = 12,
+                minSdk = 23,
+                description = "Universal APK (arm64-v8a / armeabi-v7a / x86 / x86_64, Android 6.0+), build 12"
             )
         ),
         formFactor = null
