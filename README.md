@@ -382,7 +382,7 @@ The bundle summary below describes the last generated release and is refreshed a
 
 | App | Package | Target Version (Build) | Input Format |
 |---|---|---|---|
-| **1DM** | `idm.internet.download.manager` | `20.0` (`30257`) | Universal APKM |
+| **1DM** | `idm.internet.download.manager` | `21.0` (`30271`) | Universal APKM |
 | **MX Player** | `com.mxtech.videoplayer.ad` | `3.7.1` (`2001003591`) | Standalone APK |
 | **WPS Office** | `cn.wps.moffice_eng` | `26.11.2` (`1653`) | Standalone APK (`arm64-v8a`) |
 | **AdGuard** | `com.adguard.android` | `4.16.2` (`42422001` phone / `42422002` TV) | Universal APK (phone + Android TV builds) |
@@ -545,10 +545,12 @@ Supports free **1DM 21.0** (`idm.internet.download.manager`) only. These patches
 | Field | Value |
 |---|---|
 | Package & version | `idm.internet.download.manager` — **21.0**, build `30271` |
-| Stock APKM | [1DM 21.0 (build 30271)](https://files.catbox.moe/zwghrb.apkm) |
-| APKM SHA-256 | `b098a12fd464065725b2f1db1429ce76ceba9c7e55220f37d5efb8423228073d` |
-| `base.apk` SHA-256 | `ad081a22e206f340981a433e13c2d5c3598fa8a1269c8ef9d47240b1eef07eb8` |
-| Signing certificate SHA-256 | `9f48b6b2741fe7e4f78ea7375f469e99086c07f45a6c7f38407f0483d2451ce7` |
+| Stock APKM | [APKMirror — 1DM 21.0 (build 30271), universal APKM](https://www.apkmirror.com/apk/vicky-bonick/idm-download-video-movie-music-anime-torrent/1dm-browser-video-download-21-0-release/1dm-browser-video-download-21-0-2-android-apk-download/) |
+| Tested APKM SHA-256 | `b098a12fd464065725b2f1db1429ce76ceba9c7e55220f37d5efb8423228073d` |
+| Tested `base.apk` SHA-256 | `ad081a22e206f340981a433e13c2d5c3598fa8a1269c8ef9d47240b1eef07eb8` |
+| Tested signing certificate SHA-256 | `9f48b6b2741fe7e4f78ea7375f469e99086c07f45a6c7f38407f0483d2451ce7` |
+
+The APKM and base APK hashes are from the tested sample; the APKMirror download has not been independently hash-verified.
 
 <!-- Compatibility anchors for links in the last released, CI-generated patch catalog.
      The release workflow replaces that catalog when it generates the next release. -->
