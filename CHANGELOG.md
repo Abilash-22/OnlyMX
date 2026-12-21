@@ -1,3 +1,9 @@
+## [3.1.1-dev.1](https://github.com/ginDoki19/GinArena-patch/compare/v3.1.0...v3.1.1-dev.1) (2026-12-21)
+
+### 🚀 Updated App Support
+
+* **1dm:** retarget patches to 21.0 ([fe3624d](https://github.com/ginDoki19/GinArena-patch/commit/fe3624dbfc1f44f2f01ae960ca26492c15be6aca))
+
 ## [3.1.0](https://github.com/ginDoki19/GinArena-patch/compare/v3.0.0...v3.1.0) (2026-12-20)
 
 ### 🐛 Bug Fixes

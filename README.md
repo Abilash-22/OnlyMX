@@ -38,27 +38,7 @@
 The bundle summary below describes the last generated release and is refreshed automatically by the release workflow; source changes on this branch can be newer.
 
 <!-- PATCHES_START -->
-> **[v3.1.0](https://github.com/ginDoki19/GinArena-patch/releases/tag/v3.1.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;67 patches total&nbsp;&nbsp;•&nbsp;&nbsp;**[⬇️ Download patches-3.1.0.mpp](https://github.com/ginDoki19/GinArena-patch/releases/download/v3.1.0/patches-3.1.0.mpp)**
-<details>
-<summary>📦 1DM&nbsp;&nbsp;•&nbsp;&nbsp;5 patches</summary>
-<br>
-
-**🎯 Supported versions:**
-
-| 20.0 |
-| :---: |
-| Universal APKM (160-640 dpi, Android 7.0+), build 30257 |
-
-| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
-|----------|----------------|-----------|
-| [AdBlocker turbo & userscript bundle](#adblocker-turbo--userscript-bundle) | Updates the built-in ad blocker automatically in seconds instead of minutes, and can add a shortlink bypass userscript. | • AdBlocker engine mode<br>• Bundle Bypass All Shortlinks userscript |
-| [Browser setup prompts only once](#browser-setup-prompts-only-once) | Shows the one-time browser setup prompts only once, even if you close the browser early. |  |
-| [Optimize cold start and battery](#optimize-cold-start-and-battery) | Makes the app open faster, use less battery in the background, and stay in Recents when you press Back. |  |
-| [Preset browser settings](#preset-browser-settings) | Sets Brave as the default search engine on fresh installs. You can change it anytime in 1DM. | • Search engine<br>• Search suggestions<br>• Search by image |
-| [Remove ads and promotions](#remove-ads-and-promotions) | Removes banner and popup ads, upgrade offers, and sponsored shortcuts. |  |
-
-</details>
-
+> **[v3.1.1-dev.1](https://github.com/ginDoki19/GinArena-patch/releases/tag/v3.1.1-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;65 patches total&nbsp;&nbsp;•&nbsp;&nbsp;**[⬇️ Download patches-3.1.1-dev.1.mpp](https://github.com/ginDoki19/GinArena-patch/releases/download/v3.1.1-dev.1/patches-3.1.1-dev.1.mpp)**
 <details>
 <summary>📦 FCTV33&nbsp;&nbsp;•&nbsp;&nbsp;5 patches</summary>
 <br>
@@ -356,6 +336,24 @@ The bundle summary below describes the last generated release and is refreshed a
 | [Hide playback controls at stream open](#hide-playback-controls-at-stream-open-tflix) | Starts streams with playback controls hidden; tap the video to show them. |  |
 | [Improve favorites navigation](#improve-favorites-navigation) | Adds a Favorites back control and returns to the previous section when leaving favorites. |  |
 | [Remove sponsor ads](#remove-sponsor-ads) | Skips sponsor ads and offers controls for ad banners, the promo bar, update prompts, and the welcome prompt. | • Hide ad banners<br>• Bypass update prompts & force-update<br>• Hide promo announcement bar<br>• Disable welcome prompt by default |
+
+</details>
+
+<details>
+<summary>📦 1DM&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 21.0 |
+| :---: |
+| Universal APKM (160-640 dpi, Android 7.0+), build 30271 |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Preset browser settings](#preset-browser-settings) | Sets Brave as the default search engine on fresh installs. You can change it anytime in 1DM. | • Search engine<br>• Search suggestions<br>• Search by image |
+| [Remove ads and promotions](#remove-ads-and-promotions) | Suppresses ads, promotions and server notifications while retaining download notifications. |  |
+| [Suppress browser setup prompts](#suppress-browser-setup-prompts) | Suppresses browser setup prompts and add-to-home suggestions without changing saved settings. |  |
 
 </details>
 
