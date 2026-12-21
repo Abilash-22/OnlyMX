@@ -35,7 +35,7 @@
 
 ## 🩹 Patches list
 
-The bundle summary below is refreshed automatically by the release workflow.
+The bundle summary below describes the last generated release and is refreshed automatically by the release workflow; source changes on this branch can be newer.
 
 <!-- PATCHES_START -->
 > **[v3.1.0](https://github.com/ginDoki19/GinArena-patch/releases/tag/v3.1.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;67 patches total&nbsp;&nbsp;•&nbsp;&nbsp;**[⬇️ Download patches-3.1.0.mpp](https://github.com/ginDoki19/GinArena-patch/releases/download/v3.1.0/patches-3.1.0.mpp)**
@@ -527,42 +527,36 @@ The bundle summary below is refreshed automatically by the release workflow.
 </details>
 
 <details>
-<summary><b>📦 1DM</b> (<code>20.0</code>, build <code>30257</code>) — Cloud AdBlocker, cold-start boost &amp; stock APKM</summary>
+<summary><b>📦 1DM</b> (<code>21.0</code>, build <code>30271</code>) — ads, promotions &amp; browser setup</summary>
 <br>
 
-Makes free **1DM 20.0** (`idm.internet.download.manager`) a fast, ad-free downloader and browser. *Does not unlock paid 1DM+ features or include 1DM+ code.*
-
-#### AdBlocker turbo & userscript bundle
-
-*On by default.* Keeps the 28-list (~1.22M rules) ad blocker updated via **AdBlocker engine mode**:
-- **☁️ Cloud (default):** Downloads weekly prebuilt filters in ~2 seconds (falls back to Local Turbo if you add custom lists, and keeps existing filters if a build is delayed).
-- **⚡ Local Turbo:** Rebuilds filters locally much faster than stock, updating weekly.
-- **Stock:** Leaves 1DM's built-in builder unchanged.
-- **Bypass All Shortlinks** userscript *(on by default)*: Mobile-focused, self-updating, respects your toggle, and stays deleted if removed.
-
-#### Optimize cold start and battery
-
-*On by default.* Defers loading the browser engine until needed, stops background battery drain when minimized, and keeps 1DM in Recents on **Back** (drawer **Exit** still closes completely).
+Supports free **1DM 21.0** (`idm.internet.download.manager`) only. These patches do not unlock paid 1DM+ features.
 
 #### Remove ads and promotions
 
-*On by default.* Strips banner/popup ads, *"Rate 1DM"* / *"Upgrade to 1DM+"* nags, VPN/sale promos, sponsored shortcuts, and ~10 MB of ad/tracking SDKs without affecting downloads, torrents, or the browser.
+*On by default.* Suppresses banner and interstitial ads, sponsored browser tiles, promotional strips, the upgrade footer and sale subtitle. It suppresses server-delivered notifications, including non-promotional announcements; local download and service notifications are retained. Notification behavior can vary with Android or Play Services, so check it on your device.
 
-#### Browser setup prompts only once
+#### Suppress browser setup prompts
 
-*Off by default.* Shows one-time browser setup prompts (default browser, accessibility, adblocker) only once even if dismissed early.
+*Off by default.* Suppresses browser onboarding prompts and add-browser-to-home suggestions, including shortcut-menu setup. Existing settings are not changed; browser settings and manually created shortcuts remain available.
 
 #### Preset browser settings
 
-*Off by default.* Sets Brave as the default search engine on fresh installs and Google for image search (existing settings are preserved and remain editable).
+*Off by default.* On fresh installs, defaults normal and incognito search to Brave, matching suggestions, and reverse-image search to Google. Search engine, suggestions and reverse-image provider can be changed in the patch options. Existing saved or imported choices are not overwritten.
 
 | Field | Value |
 |---|---|
-| Package & Version | `idm.internet.download.manager` — **20.0** (build `30257`, not `20257`) |
-| Stock Download | [APKMirror — 1DM 20.0 universal APKM (160–640 dpi, Android 7.0+)](https://www.apkmirror.com/apk/Vicky%20Bonick/idm-download-video-movie-music-anime-torrent/1dm-browser-video-download-20-0-release/1dm-browser-video-download-20-0-2-android-apk-download/) *(Uptodown 20.0 XAPK also works if selected directly in Morphe)* |
-| APKM SHA-256 | `4c36d570f5cdbbbdbba4d2217aba33ed0e1bbf6179e6eb3b9eb17d936124b005` |
-| `base.apk` SHA-256 | `b55935a4435da5d3623aa8c94384039d9f07128a58ba1a93f427a5a21924c3ab` |
-| Signing Cert SHA-256 | `9f48b6b2741fe7e4f78ea7375f469e99086c07f45a6c7f38407f0483d2451ce7` |
+| Package & version | `idm.internet.download.manager` — **21.0**, build `30271` |
+| Stock APKM | [1DM 21.0 (build 30271)](https://files.catbox.moe/zwghrb.apkm) |
+| APKM SHA-256 | `b098a12fd464065725b2f1db1429ce76ceba9c7e55220f37d5efb8423228073d` |
+| `base.apk` SHA-256 | `ad081a22e206f340981a433e13c2d5c3598fa8a1269c8ef9d47240b1eef07eb8` |
+| Signing certificate SHA-256 | `9f48b6b2741fe7e4f78ea7375f469e99086c07f45a6c7f38407f0483d2451ce7` |
+
+<!-- Compatibility anchors for links in the last released, CI-generated patch catalog.
+     The release workflow replaces that catalog when it generates the next release. -->
+<a id="adblocker-turbo--userscript-bundle"></a>
+<a id="browser-setup-prompts-only-once"></a>
+<a id="optimize-cold-start-and-battery"></a>
 
 </details>
 
@@ -1015,7 +1009,7 @@ This patch also neuters Xodo's hidden self-verification (`XodoVerificationHelper
 > [!IMPORTANT]
 > - **Never re-patch an already-patched APK.** Always start from the clean stock file above.
 > - **Do not force-patch unsupported versions** in Expert Mode; new versions require a fingerprint audit.
-> - **1DM 20.0** includes cloud adblocker updates and cold-start optimizations. Other apps that are already working do not need re-patching just because the bundle version bumped.
+> - Apps that are already working do not need re-patching just because the bundle version bumped.
 
 </details>
 
