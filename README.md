@@ -38,7 +38,7 @@
 The bundle summary below describes the last generated release and is refreshed automatically by the release workflow; source changes on this branch can be newer.
 
 <!-- PATCHES_START -->
-> **[v3.1.1](https://github.com/ginDoki19/GinArena-patch/releases/tag/v3.1.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;68 patches total&nbsp;&nbsp;•&nbsp;&nbsp;**[⬇️ Download patches-3.1.1.mpp](https://github.com/ginDoki19/GinArena-patch/releases/download/v3.1.1/patches-3.1.1.mpp)**
+> **[v3.2.0-dev.1](https://github.com/ginDoki19/GinArena-patch/releases/tag/v3.2.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;68 patches total&nbsp;&nbsp;•&nbsp;&nbsp;**[⬇️ Download patches-3.2.0-dev.1.mpp](https://github.com/ginDoki19/GinArena-patch/releases/download/v3.2.0-dev.1/patches-3.2.0-dev.1.mpp)**
 <details>
 <summary>📦 FCTV33&nbsp;&nbsp;•&nbsp;&nbsp;5 patches</summary>
 <br>

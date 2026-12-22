@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "3.1.1",
+  "version": "3.2.0-dev.1",
   "patches": [
     {
       "name": "Add fullscreen back button",
@@ -1137,40 +1137,6 @@
       "category": null,
       "compatiblePackages": [
         {
-          "packageName": "com.livxow.tv",
-          "name": "LivXow",
-          "description": null,
-          "apkFileType": "APK",
-          "appIconColor": null,
-          "signatures": [
-            "9ff349c0c047abd68e169980484b43926b6ff2d251a430fe44e3ae3e2930e1d2"
-          ],
-          "formFactor": null,
-          "targets": [
-            {
-              "version": "2.5",
-              "versionCodes": {
-                "ARM64_V8A": 7,
-                "ARMEABI_V7A": 7,
-                "X86_64": 7,
-                "X86": 7
-              },
-              "isExperimental": false,
-              "minSdk": 23,
-              "description": "Universal APK (arm64-v8a / armeabi-v7a / x86 / x86_64, Android 6.0+), build 7"
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
-      "name": "Improve Android TV playback controls",
-      "description": "Helps the Android TV remote reveal native playback controls and focus the seekbar when available. Live streams may not be seekable.",
-      "default": true,
-      "category": null,
-      "compatiblePackages": [
-        {
           "packageName": "com.crexify.tv",
           "name": "CrexiFy TV",
           "description": null,
@@ -1226,6 +1192,40 @@
               "isExperimental": false,
               "minSdk": 23,
               "description": "Universal APK (arm64-v8a / armeabi-v7a / x86 / x86_64, Android 6.0+), build 18"
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Improve Android TV playback controls",
+      "description": "Helps the Android TV remote reveal native playback controls and focus the seekbar when available. Live streams may not be seekable.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.livxow.tv",
+          "name": "LivXow",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": null,
+          "signatures": [
+            "9ff349c0c047abd68e169980484b43926b6ff2d251a430fe44e3ae3e2930e1d2"
+          ],
+          "formFactor": null,
+          "targets": [
+            {
+              "version": "2.5",
+              "versionCodes": {
+                "ARM64_V8A": 7,
+                "ARMEABI_V7A": 7,
+                "X86_64": 7,
+                "X86": 7
+              },
+              "isExperimental": false,
+              "minSdk": 23,
+              "description": "Universal APK (arm64-v8a / armeabi-v7a / x86 / x86_64, Android 6.0+), build 7"
             }
           ]
         }

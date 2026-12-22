@@ -1,3 +1,9 @@
+## [3.2.0-dev.1](https://github.com/ginDoki19/GinArena-patch/compare/v3.1.1...v3.2.0-dev.1) (2026-12-22)
+
+### ✨ New Features
+
+* **daylio:** add support for Daylio 1.74.0 ([052ad43](https://github.com/ginDoki19/GinArena-patch/commit/052ad4331c5a1108a15ec04ef739079004fef1b1))
+
 ## [3.1.1](https://github.com/ginDoki19/GinArena-patch/compare/v3.1.0...v3.1.1) (2026-12-21)
 
 ### 🐛 Bug Fixes
