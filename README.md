@@ -789,7 +789,7 @@ a guarantee that all telemetry is disabled. Use a fresh stock APK when changing 
 <summary><b>📦 PlayZ TV</b> (<code>2.6</code>, build <code>10</code>) — Ad/popup removal &amp; stock APK</summary>
 <br>
 
-#### Remove ads & restrictions
+#### Remove ads and restrictions
 
 *On by default.* Sanitizes ad/banner config values, disables timed popunder and automatic Telegram promo paths, and bypasses the verified root/companion-app blocking checks while keeping playback and config fetching intact.
 
@@ -924,24 +924,25 @@ Makes **AK47 Sports 1.7** (`app.aksports.live`) load its full Events/Upcoming ca
 </details>
 
 <details>
-<summary><b>📦 WPS Office</b> (<code>26.11.2</code>, build <code>1653</code>) — Local Pro tools, MicroG sign-in &amp; stock APK</summary>
+<summary><b>📦 WPS Office</b> (<code>26.12.1</code>, build <code>1661</code>) — Local Pro tools, MicroG sign-in &amp; stock APK</summary>
 <br>
 
 > [!IMPORTANT]
-> Uninstall stock WPS first (back up local files) and **sign in** on the patched app — WPS reports no membership while signed out. On first launch, back out of Google One Tap if it stalls and sign in on the regular login screen underneath.
+> Supports only WPS Office **26.12.1 (1661)**, standalone arm64-v8a. Back up local files, uninstall stock WPS, install the patched build, and **sign in** — WPS reports no membership while signed out. If Google One Tap stalls on first launch, back out and use the regular login screen underneath.
 
 #### Unlock premium features
 
-*On by default.* Unlocks **on-device** tools (PDF split/merge/compress, image export, watermark-free save, local OCR, bundled Pro fonts/templates). Cloud AI, cloud conversion/OCR, cloud storage, and remote `func_switch`/`/auth_query` features are server-authorized and cannot be unlocked client-side. The scan-editor entitlement checks are handled separately from image processing; Remove Handwriting export was verified on-device with this patch.
+*On by default.* Unlocks selected client-side premium checks and local tools, including PDF split/merge/compress, image export, watermark-free save, local OCR, and bundled Pro fonts/templates. Cloud AI, cloud conversion/OCR, cloud storage, and remote `func_switch`/`/auth_query` features remain server-authorized. The scan-editor entitlement checks are separate from image processing; Remove Handwriting export has been verified on-device. Compress & Share has also been tested on this build: its client-side Pro+ prompt is bypassed and the existing compression/share continuation is resumed. Server-side cloud restrictions and network requirements still apply.
 
 | Option | Default | Effect |
 |---|:---:|---|
-| **Unlock premium tools (main switch)** | **on** | Answers local entitlement checks as Pro |
-| Show a Pro account / Open Pro menus / Pass ownership checks | **on** | Displays Pro status and opens local tools/fonts/templates |
-| Remove ads / Hide "already a member" / Hide tool-page upgrade banner | **on** | Removes ads and membership banners/popups |
-| Complete scan editor membership checks | **on** | Completes the scan editor's callback-based membership check instead of waiting indefinitely |
-| Complete premium scan effect checks | **on** | Resolves diamond-effect checks such as Remove Handwriting; the image-processing/export pipeline is not rewritten |
-| Turn AI features off / Skip the ad pre-check / Report the stock signature | **off** | Optional troubleshooting & analytics tweaks |
+| **Unlock premium tools (main switch)** | **on** | Answers covered local entitlement checks as Pro |
+| Show a Pro account / Open Pro menus / Pass ownership checks | **on** | Displays Pro status and opens local tools, fonts, templates, and covered PDF tools |
+| Remove ads / Hide membership popup / Hide tool-page upgrade banner | **on** | Removes ad requests and the covered membership/upgrade prompts |
+| **Unlock Compress & Share** | **on** | Skips its client-side cloud-entitlement upsell and resumes the existing flow; WPS cloud services may still require network access |
+| Unlock scan editor tools | **on** | Completes the scan editor's callback-based membership check |
+| Unlock premium scan effects | **on** | Resolves covered diamond-effect checks such as Remove Handwriting; image processing/export is not rewritten |
+| Limit AI premium access / Skip the ad check / Use stock identity for analytics | **off** | Optional AI entitlement filter, ad-status behavior, and analytics-only setting; coverage is limited to the named checks |
 
 <a id="google-sign-in-through-microg-re"></a>
 
@@ -951,21 +952,21 @@ Makes **AK47 Sports 1.7** (`app.aksports.live`) load its full Events/Upcoming ca
 
 | Field | Value |
 |---|---|
-| Package & Version | `cn.wps.moffice_eng` — **26.11.2** (build `1653`, standalone `arm64-v8a` APK, Android 7.0+). |
-| Stock Download | [APKMirror — WPS Office 26.11.2](https://www.apkmirror.com/apk/wps-software-pte-ltd/wps-office-pdf/wps-office-pdf-word-sheet-26-11-2-release/) (choose the standalone APK, build `1653`, arm64-v8a) |
-| Stock APK SHA-256 (audited input) | `718177c1ddd78e38346e0266af50f21083d4b9038eb2cd17eb4963946fb107db` |
+| Package & Version | `cn.wps.moffice_eng` — **26.12.1** (build `1661`, standalone `arm64-v8a` APK, Android 7.0+). |
+| Stock Download | [APKMirror — WPS Office 26.12.1 (1661)](https://www.apkmirror.com/apk/wps-software-pte-ltd/wps-office-pdf/wps-office-pdf-word-sheet-26-12-1-release/wps-office-pdf-word-sheet-26-12-1-4-android-apk-download/) (standalone arm64-v8a APK) |
+| Stock APK SHA-256 (audited input) | `4edf91ebcac0065ebbe22db5c97d04cbf6640a850a9749223e2c80b23e603525` |
 | Signing Cert SHA-256 | `643990878d3ca83952a5be5f3e58d9f8bb6cdc57bf0f228700212071c68db3d7` |
 
 #### Reduce WPS ad and promo clutter
 
-*On by default.* Blocks in-app ads and hides upgrade/promo surfaces in WPS Office 26.11.2. Sign-in and premium access are separate patches and are not affected.
+*Off by default.* Optional controls to block ads and hide upgrade/promo surfaces in WPS Office 26.12.1. Sign-in and premium access are separate patches and are not affected.
 
 | Option | Default | Effect |
 |---|:---:|---|
-| Block ads | **on** | Stops in-app ad slots |
-| Hide storage and export prompts | **on** | Removes upgrade prompts on storage/export flows |
-| Hide Me-tab campaigns | **on** | Hides promo campaigns on the Me tab |
-| Hide Pro+ promotions | **on** | Hides Pro+ upsell surfaces |
+| Block ads | **off** | Stops covered in-app ad requests |
+| Hide storage and export prompts | **off** | Hides the selected storage/export upgrade tip bar |
+| Hide Me-tab campaigns | **off** | Hides campaign cards on the Me tab |
+| Hide Pro+ promotions | **off** | Hides covered Pro+ promotion cards/banners |
 
 </details>
 

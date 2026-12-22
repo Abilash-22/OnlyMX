@@ -295,10 +295,10 @@ object Constants {
         signatures = setOf(WPS_OFFICE_SIGNER_SHA256),
         targets = listOf(
             AppTarget(
-                version = "26.11.2",
-                versionCode = 1653,
-                minSdk = 26,
-                description = "Standalone APK (arm64-v8a, Android 7.0+), build 1653, APKMirror"
+                version = "26.12.1",
+                versionCode = 1661,
+                minSdk = 24,
+                description = "Standalone APK (arm64-v8a, Android 7.0+), build 1661, APKMirror"
             )
         )
     )
