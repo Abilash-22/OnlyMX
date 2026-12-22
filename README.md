@@ -791,14 +791,15 @@ a guarantee that all telemetry is disabled. Use a fresh stock APK when changing 
 
 #### Remove ads & restrictions
 
-*On by default.* Removes ads, timed popunder pages, and the automatic Telegram popup while keeping manual links and channels untouched.
+*On by default.* Sanitizes ad/banner config values, disables timed popunder and automatic Telegram promo paths, and bypasses the verified root/companion-app blocking checks while keeping playback and config fetching intact.
 
-- **Push notifications — on by default.** Unregisters PlayZ's own `PushService`, Firebase Messaging and the C2DM receiver, and replaces the receive handler so a message cannot post. The Android 13+ notification permission prompt is skipped in the same pass, so nothing asks for a permission the build no longer holds.
-- **What still works:** channels, search, categories, the player, and every manual Telegram button in the app.
+- **Remove push notifications — on by default.** Removes PlayZ's notification/FCM receive permission declarations and makes its app-level message/token callbacks no-ops. Firebase's shared components remain for Remote Config. The remaining permission-request launchers and complete FCM suppression still need device verification; the patch does not claim those paths are fully suppressed on every Android version.
+- **What still works:** channels, search, categories, playback, config fetching, and manual Telegram links/buttons.
 
 | Field | Value |
 |---|---|
 | Package & Version | `com.playz.tv` — **2.6** (build `10`, universal APK). Only `2.6` is supported. |
+| Stock Download | [playztvapp.com](https://playztvapp.com/) · [Official v2.6 update](https://t.me/playztvdb/10) |
 | APK SHA-256 | `42bcbc8d35d4590dcf2f355a333665b4787d25decba1591377bfef341b88c493` |
 | Signing Cert SHA-256 | `05ecca660d7656ce2c65a878c9e49a169558c2a44976f26c369393eccf9dc44b` |
 
