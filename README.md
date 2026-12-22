@@ -38,7 +38,7 @@
 The bundle summary below describes the last generated release and is refreshed automatically by the release workflow; source changes on this branch can be newer.
 
 <!-- PATCHES_START -->
-> **[v3.1.1](https://github.com/ginDoki19/GinArena-patch/releases/tag/v3.1.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;65 patches total&nbsp;&nbsp;•&nbsp;&nbsp;**[⬇️ Download patches-3.1.1.mpp](https://github.com/ginDoki19/GinArena-patch/releases/download/v3.1.1/patches-3.1.1.mpp)**
+> **[v3.1.1](https://github.com/ginDoki19/GinArena-patch/releases/tag/v3.1.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;68 patches total&nbsp;&nbsp;•&nbsp;&nbsp;**[⬇️ Download patches-3.1.1.mpp](https://github.com/ginDoki19/GinArena-patch/releases/download/v3.1.1/patches-3.1.1.mpp)**
 <details>
 <summary>📦 FCTV33&nbsp;&nbsp;•&nbsp;&nbsp;5 patches</summary>
 <br>
@@ -150,6 +150,24 @@ The bundle summary below describes the last generated release and is refreshed a
 | [Improve Android TV playback controls](#improve-android-tv-playback-controls-cricfy-tv) | On Android TV, prefers the seekbar when controls open and helps retain focus when live-source tabs auto-focus. Seeking depends on the stream. |  |
 | [Pin favourite categories to the top](#pin-favourite-categories-to-the-top-cricfy-tv) | Long-press categories to pin, reorder or unpin them. Your order is saved. |  |
 | [Remove ads & restrictions](#remove-ads--restrictions-cricfy-tv) | Stops background bandwidth sharing, removes ads, and hides the player app logo on 7.5. | • Hide promo marquee ticker<br>• Bypass update & force-update screen<br>• Block promotional push notifications<br>• Bypass clone, work-profile & sniffer checks<br>• Strip unused ad native libraries |
+
+</details>
+
+<details>
+<summary>📦 Daylio&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 1.74.0 |
+| :---: |
+| Universal APKM (arm64-v8a / armeabi-v7a / x86 / x86_64, 480–640 dpi, Android 8.0+), build 297 |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Google Drive backup through MicroG-RE](#google-drive-backup-through-microg-re) | Enables Daylio Google Drive account sign-in and backup through MicroG-RE 7.6.2. Off by default; requires a Google account in MicroG-RE. |  |
+| [Hide in-app app promotions](#hide-in-app-app-promotions) | Hides Daylio's cross-promotional app banners and BetterHelp corner popup. Independent of Daylio Premium and MicroG-RE patches; on by default. |  |
+| [Unlock premium](#unlock-premium) | Unlocks all premium features locally. |  |
 
 </details>
 
@@ -377,7 +395,7 @@ The bundle summary below describes the last generated release and is refreshed a
 <!-- PATCHES_END -->
 
 <details>
-<summary><b>🗺️ Supported Apps at a Glance</b> — 18 apps, exact target builds &amp; input formats</summary>
+<summary><b>🗺️ Supported Apps at a Glance</b> — 19 apps, exact target builds &amp; input formats</summary>
 <br>
 
 | App | Package | Target Version (Build) | Input Format |
@@ -392,6 +410,7 @@ The bundle summary below describes the last generated release and is refreshed a
 | **CRICFy TV** | `com.cricfytv.sports` | `7.5` (`55`) | Universal APK (phone + Android TV) |
 | **CricPK TV** | `com.pro.cricpk` | `2.5` (`8`) | Universal APK (phone + Android TV) |
 | **CricZ TV** | `com.pro.cricztv` | `7.4` (`11`) | Universal APK (phone + Android TV) |
+| **Daylio** | `net.daylio` | `1.74.0` (`297`) | Universal APKM |
 | **CrexiFy TV** | `com.crexify.tv` | `4.5` (`12`) | Universal APK (phone + Android TV) |
 | **PlayZ TV** | `com.playz.tv` | `2.6` (`10`) | Universal APK (phone + Android TV) |
 | **SK Tech TV** | `com.live.sktechtv` | `2.8` (`18`) | Universal APK (phone + Android TV) |
@@ -406,6 +425,32 @@ The bundle summary below describes the last generated release and is refreshed a
 ---
 
 ## 📖 App & Patch Guides
+
+<details>
+<summary><b>📦 Daylio</b> (<code>1.74.0</code>, build <code>297</code>) — local Premium, optional MicroG-RE backup &amp; promo removal</summary>
+<br>
+
+Supports **Daylio** (`net.daylio`) version **1.74.0**, build **297**, universal APKM. Other Daylio versions are not supported.
+
+#### Unlock premium
+
+*On by default.* Enables Daylio's local Premium state and prevents its local expiration/revocation handlers from clearing that state. This does not create a purchase, receipt, or billing token; the real Play Billing flow remains untouched. The patch was statically validated against the target DEX; on-device behavior has not been independently verified.
+
+#### Google Drive backup through MicroG-RE
+
+*Off by default.* Routes Daylio's Google sign-in and Drive-backup calls through **MicroG-RE 7.6.2**. Enable only if MicroG-RE is installed and the Google account is already added there. Leave off when using Google Play services. This is an opt-in sign-in compatibility patch, separate from Premium.
+
+#### Hide in-app app promotions
+
+*On by default.* Hides Daylio's in-app cross-promotion banners and BetterHelp corner icon/popup. It does not change Premium or the MicroG-RE sign-in patch.
+
+| Field | Value |
+|---|---|
+| Package &amp; version | `net.daylio` — **1.74.0**, build `297` (Android 8.0+) |
+| Stock APKM | [APKMirror — Daylio 1.74.0 (2)](https://www.apkmirror.com/apk/habitics/daylio-diary-journal-mood-tracker/daylio-journal-mood-tracker-1-74-0-release/daylio-journal-mood-tracker-1-74-0-2-android-apk-download/) |
+| Input format | Universal APKM (base + split APKs) |
+
+</details>
 
 <details>
 <summary><b>📺 Shared TV Patches</b> — category pinning, playback controls, TV search &amp; debloat matrix</summary>

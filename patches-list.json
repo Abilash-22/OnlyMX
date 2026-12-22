@@ -407,6 +407,40 @@
       "options": []
     },
     {
+      "name": "Google Drive backup through MicroG-RE",
+      "description": "Enables Daylio Google Drive account sign-in and backup through MicroG-RE 7.6.2. Off by default; requires a Google account in MicroG-RE.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "net.daylio",
+          "name": "Daylio",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#26A69A",
+          "signatures": [
+            "6afb7e4100413a77e13b6a1e4f8ac1f9e3421862b3678fb9abe6aa531e859a9d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.74.0",
+              "versionCodes": {
+                "ARM64_V8A": 297,
+                "ARMEABI_V7A": 297,
+                "X86_64": 297,
+                "X86": 297
+              },
+              "isExperimental": false,
+              "minSdk": 26,
+              "description": "Universal APKM (arm64-v8a / armeabi-v7a / x86 / x86_64, 480–640 dpi, Android 8.0+), build 297"
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Google sign-in through MicroG RE",
       "description": "Enables Google sign-in in WPS through MicroG RE. A Google account is required.",
       "default": false,
@@ -514,6 +548,40 @@
               "isExperimental": false,
               "minSdk": 23,
               "description": "Universal APK (arm64-v8a / armeabi-v7a / x86 / x86_64, Android 6.0+), build 14"
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide in-app app promotions",
+      "description": "Hides Daylio's cross-promotional app banners and BetterHelp corner popup. Independent of Daylio Premium and MicroG-RE patches; on by default.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "net.daylio",
+          "name": "Daylio",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#26A69A",
+          "signatures": [
+            "6afb7e4100413a77e13b6a1e4f8ac1f9e3421862b3678fb9abe6aa531e859a9d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.74.0",
+              "versionCodes": {
+                "ARM64_V8A": 297,
+                "ARMEABI_V7A": 297,
+                "X86_64": 297,
+                "X86": 297
+              },
+              "isExperimental": false,
+              "minSdk": 26,
+              "description": "Universal APKM (arm64-v8a / armeabi-v7a / x86 / x86_64, 480–640 dpi, Android 8.0+), build 297"
             }
           ]
         }
@@ -1069,6 +1137,40 @@
       "category": null,
       "compatiblePackages": [
         {
+          "packageName": "com.livxow.tv",
+          "name": "LivXow",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": null,
+          "signatures": [
+            "9ff349c0c047abd68e169980484b43926b6ff2d251a430fe44e3ae3e2930e1d2"
+          ],
+          "formFactor": null,
+          "targets": [
+            {
+              "version": "2.5",
+              "versionCodes": {
+                "ARM64_V8A": 7,
+                "ARMEABI_V7A": 7,
+                "X86_64": 7,
+                "X86": 7
+              },
+              "isExperimental": false,
+              "minSdk": 23,
+              "description": "Universal APK (arm64-v8a / armeabi-v7a / x86 / x86_64, Android 6.0+), build 7"
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Improve Android TV playback controls",
+      "description": "Helps the Android TV remote reveal native playback controls and focus the seekbar when available. Live streams may not be seekable.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
           "packageName": "com.crexify.tv",
           "name": "CrexiFy TV",
           "description": null,
@@ -1124,40 +1226,6 @@
               "isExperimental": false,
               "minSdk": 23,
               "description": "Universal APK (arm64-v8a / armeabi-v7a / x86 / x86_64, Android 6.0+), build 18"
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
-      "name": "Improve Android TV playback controls",
-      "description": "Helps the Android TV remote reveal native playback controls and focus the seekbar when available. Live streams may not be seekable.",
-      "default": true,
-      "category": null,
-      "compatiblePackages": [
-        {
-          "packageName": "com.livxow.tv",
-          "name": "LivXow",
-          "description": null,
-          "apkFileType": "APK",
-          "appIconColor": null,
-          "signatures": [
-            "9ff349c0c047abd68e169980484b43926b6ff2d251a430fe44e3ae3e2930e1d2"
-          ],
-          "formFactor": null,
-          "targets": [
-            {
-              "version": "2.5",
-              "versionCodes": {
-                "ARM64_V8A": 7,
-                "ARMEABI_V7A": 7,
-                "X86_64": 7,
-                "X86": 7
-              },
-              "isExperimental": false,
-              "minSdk": 23,
-              "description": "Universal APK (arm64-v8a / armeabi-v7a / x86 / x86_64, Android 6.0+), build 7"
             }
           ]
         }
@@ -2756,6 +2824,40 @@
               "isExperimental": false,
               "minSdk": 24,
               "description": "Standalone APK, Android 7+ — two per-ABI builds: armeabi-v7a 32-bit (build 111040001) & arm64-v8a 64-bit (build 211040001)"
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium",
+      "description": "Unlocks all premium features locally.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "net.daylio",
+          "name": "Daylio",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#26A69A",
+          "signatures": [
+            "6afb7e4100413a77e13b6a1e4f8ac1f9e3421862b3678fb9abe6aa531e859a9d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.74.0",
+              "versionCodes": {
+                "ARM64_V8A": 297,
+                "ARMEABI_V7A": 297,
+                "X86_64": 297,
+                "X86": 297
+              },
+              "isExperimental": false,
+              "minSdk": 26,
+              "description": "Universal APKM (arm64-v8a / armeabi-v7a / x86 / x86_64, 480–640 dpi, Android 8.0+), build 297"
             }
           ]
         }

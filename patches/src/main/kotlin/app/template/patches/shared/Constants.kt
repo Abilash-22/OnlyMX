@@ -56,6 +56,9 @@ object Constants {
     /** SHA-256 of the official WPS Office signing certificate (CN "KSO Agent", Zhuhai Kingsoft). */
     private const val WPS_OFFICE_SIGNER_SHA256 = "643990878d3ca83952a5be5f3e58d9f8bb6cdc57bf0f228700212071c68db3d7"
 
+    /** SHA-256 of the official Daylio signing certificate, unchanged in 1.74.0. */
+    private const val DAYLIO_SIGNER_SHA256 = "6afb7e4100413a77e13b6a1e4f8ac1f9e3421862b3678fb9abe6aa531e859a9d"
+
     val COMPATIBILITY_ONEDM = Compatibility(
         name = "1DM",
         packageName = "idm.internet.download.manager",
@@ -296,6 +299,22 @@ object Constants {
                 versionCode = 1653,
                 minSdk = 26,
                 description = "Standalone APK (arm64-v8a, Android 7.0+), build 1653, APKMirror"
+            )
+        )
+    )
+
+    val COMPATIBILITY_DAYLIO = Compatibility(
+        name = "Daylio",
+        packageName = "net.daylio",
+        apkFileType = ApkFileType.APKM,
+        appIconColor = 0x26A69A,
+        signatures = setOf(DAYLIO_SIGNER_SHA256),
+        targets = listOf(
+            AppTarget(
+                version = "1.74.0",
+                versionCode = 297,
+                minSdk = 26,
+                description = "Universal APKM (arm64-v8a / armeabi-v7a / x86 / x86_64, 480–640 dpi, Android 8.0+), build 297"
             )
         )
     )
