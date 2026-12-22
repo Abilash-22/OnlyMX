@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "3.2.0-dev.3",
+  "version": "3.2.0-dev.4",
   "patches": [
     {
       "name": "Add fullscreen back button",
@@ -458,16 +458,16 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "26.11.2",
+              "version": "26.12.1",
               "versionCodes": {
-                "ARM64_V8A": 1653,
-                "ARMEABI_V7A": 1653,
-                "X86_64": 1653,
-                "X86": 1653
+                "ARM64_V8A": 1661,
+                "ARMEABI_V7A": 1661,
+                "X86_64": 1661,
+                "X86": 1661
               },
               "isExperimental": false,
-              "minSdk": 26,
-              "description": "Standalone APK (arm64-v8a, Android 7.0+), build 1653, APKMirror"
+              "minSdk": 24,
+              "description": "Standalone APK (arm64-v8a, Android 7.0+), build 1661, APKMirror"
             }
           ]
         }
@@ -1667,7 +1667,7 @@
     },
     {
       "name": "Reduce WPS ad and promo clutter",
-      "description": "Optional controls to block ads and hide upgrade promotions in WPS Office 26.11.2. Sign-in and premium access remain separate.",
+      "description": "Optional controls to block ads and hide upgrade promotions in WPS Office 26.12.1. Sign-in and premium access remain separate.",
       "default": false,
       "category": null,
       "compatiblePackages": [
@@ -1683,16 +1683,16 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "26.11.2",
+              "version": "26.12.1",
               "versionCodes": {
-                "ARM64_V8A": 1653,
-                "ARMEABI_V7A": 1653,
-                "X86_64": 1653,
-                "X86": 1653
+                "ARM64_V8A": 1661,
+                "ARMEABI_V7A": 1661,
+                "X86_64": 1661,
+                "X86": 1661
               },
               "isExperimental": false,
-              "minSdk": 26,
-              "description": "Standalone APK (arm64-v8a, Android 7.0+), build 1653, APKMirror"
+              "minSdk": 24,
+              "description": "Standalone APK (arm64-v8a, Android 7.0+), build 1661, APKMirror"
             }
           ]
         }
@@ -2882,16 +2882,16 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "26.11.2",
+              "version": "26.12.1",
               "versionCodes": {
-                "ARM64_V8A": 1653,
-                "ARMEABI_V7A": 1653,
-                "X86_64": 1653,
-                "X86": 1653
+                "ARM64_V8A": 1661,
+                "ARMEABI_V7A": 1661,
+                "X86_64": 1661,
+                "X86": 1661
               },
               "isExperimental": false,
-              "minSdk": 26,
-              "description": "Standalone APK (arm64-v8a, Android 7.0+), build 1653, APKMirror"
+              "minSdk": 24,
+              "description": "Standalone APK (arm64-v8a, Android 7.0+), build 1661, APKMirror"
             }
           ]
         }
@@ -2955,6 +2955,15 @@
           "key": "bypassAsyncPrivilegeChecks",
           "title": "Hide tool-page upgrade banner",
           "description": "Hides the storage and export upgrade banner above WPS tool pages.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": true,
+          "values": null
+        },
+        {
+          "key": "bypassCompressedSharePrivilege",
+          "title": "Unlock Compress & Share",
+          "description": "Continues the Compress & Share flow past its client-side WPS Pro prompt; WPS cloud services may still require network access.",
           "required": false,
           "type": "kotlin.Boolean",
           "default": true,

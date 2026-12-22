@@ -38,7 +38,7 @@
 The bundle summary below describes the last generated release and is refreshed automatically by the release workflow; source changes on this branch can be newer.
 
 <!-- PATCHES_START -->
-> **[v3.2.0-dev.3](https://github.com/ginDoki19/GinArena-patch/releases/tag/v3.2.0-dev.3)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;68 patches total&nbsp;&nbsp;•&nbsp;&nbsp;**[⬇️ Download patches-3.2.0-dev.3.mpp](https://github.com/ginDoki19/GinArena-patch/releases/download/v3.2.0-dev.3/patches-3.2.0-dev.3.mpp)**
+> **[v3.2.0-dev.4](https://github.com/ginDoki19/GinArena-patch/releases/tag/v3.2.0-dev.4)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;68 patches total&nbsp;&nbsp;•&nbsp;&nbsp;**[⬇️ Download patches-3.2.0-dev.4.mpp](https://github.com/ginDoki19/GinArena-patch/releases/download/v3.2.0-dev.4/patches-3.2.0-dev.4.mpp)**
 <details>
 <summary>📦 FCTV33&nbsp;&nbsp;•&nbsp;&nbsp;5 patches</summary>
 <br>
@@ -177,15 +177,15 @@ The bundle summary below describes the last generated release and is refreshed a
 
 **🎯 Supported versions:**
 
-| 26.11.2 |
+| 26.12.1 |
 | :---: |
-| Standalone APK (arm64-v8a, Android 7.0+), build 1653, APKMirror |
+| Standalone APK (arm64-v8a, Android 7.0+), build 1661, APKMirror |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Google sign-in through MicroG RE](#google-sign-in-through-microg-re) | Enables Google sign-in in WPS through MicroG RE. A Google account is required. | • Use WPS identity for sign-in<br>• Route Google services through MicroG<br>• Enable Google services availability<br>• Route notifications through MicroG<br>• Allow WPS to find MicroG |
-| [Reduce WPS ad and promo clutter](#reduce-wps-ad-and-promo-clutter) | Optional controls to block ads and hide upgrade promotions in WPS Office 26.11.2. Sign-in and premium access remain separate. | • Block ads<br>• Hide storage and export prompts<br>• Hide Me-tab campaigns<br>• Hide Pro+ promotions |
-| [Unlock premium features](#unlock-premium-features) | Unlocks selected premium tools and hides related upgrade prompts. Sign in to WPS first. | • Unlock premium tools<br>• Show a Pro account<br>• Open Pro menus<br>• Pass ownership checks<br>• Remove ads<br>• Hide membership popup<br>• Hide tool-page upgrade banner<br>• Unlock scan editor tools<br>• Unlock premium scan effects<br>• Limit AI premium access<br>• Skip the ad check<br>• Use stock identity for analytics |
+| [Reduce WPS ad and promo clutter](#reduce-wps-ad-and-promo-clutter) | Optional controls to block ads and hide upgrade promotions in WPS Office 26.12.1. Sign-in and premium access remain separate. | • Block ads<br>• Hide storage and export prompts<br>• Hide Me-tab campaigns<br>• Hide Pro+ promotions |
+| [Unlock premium features](#unlock-premium-features) | Unlocks selected premium tools and hides related upgrade prompts. Sign in to WPS first. | • Unlock premium tools<br>• Show a Pro account<br>• Open Pro menus<br>• Pass ownership checks<br>• Remove ads<br>• Hide membership popup<br>• Hide tool-page upgrade banner<br>• Unlock Compress & Share<br>• Unlock scan editor tools<br>• Unlock premium scan effects<br>• Limit AI premium access<br>• Skip the ad check<br>• Use stock identity for analytics |
 
 </details>
 

@@ -1,3 +1,9 @@
+## [3.2.0-dev.4](https://github.com/ginDoki19/GinArena-patch/compare/v3.2.0-dev.3...v3.2.0-dev.4) (2026-12-22)
+
+### ✨ New Features
+
+* **wps:** support WPS Office 26.12.1 (1661) ([11684bc](https://github.com/ginDoki19/GinArena-patch/commit/11684bc9cf47ef4f3128c7934e2b5ce13a980ee7))
+
 ## [3.2.0-dev.3](https://github.com/ginDoki19/GinArena-patch/compare/v3.2.0-dev.2...v3.2.0-dev.3) (2026-12-22)
 
 ### 🐛 Bug Fixes
