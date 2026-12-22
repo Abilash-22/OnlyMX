@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "3.2.0-dev.1",
+  "version": "3.2.0-dev.2",
   "patches": [
     {
       "name": "Add fullscreen back button",
@@ -408,7 +408,7 @@
     },
     {
       "name": "Google Drive backup through MicroG-RE",
-      "description": "Enables Daylio Google Drive account sign-in and backup through MicroG-RE 7.6.2. Off by default; requires a Google account in MicroG-RE.",
+      "description": "Enables Daylio Google Drive sign-in and backup through MicroG-RE. Off by default; requires a Google account in MicroG-RE.",
       "default": false,
       "category": null,
       "compatiblePackages": [
@@ -556,7 +556,7 @@
     },
     {
       "name": "Hide in-app app promotions",
-      "description": "Hides Daylio's cross-promotional app banners and BetterHelp corner popup. Independent of Daylio Premium and MicroG-RE patches; on by default.",
+      "description": "Hides Daylio app-promotion banners and the BetterHelp corner icon and popup. On by default.",
       "default": true,
       "category": null,
       "compatiblePackages": [

@@ -38,7 +38,7 @@
 The bundle summary below describes the last generated release and is refreshed automatically by the release workflow; source changes on this branch can be newer.
 
 <!-- PATCHES_START -->
-> **[v3.2.0-dev.1](https://github.com/ginDoki19/GinArena-patch/releases/tag/v3.2.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;68 patches total&nbsp;&nbsp;•&nbsp;&nbsp;**[⬇️ Download patches-3.2.0-dev.1.mpp](https://github.com/ginDoki19/GinArena-patch/releases/download/v3.2.0-dev.1/patches-3.2.0-dev.1.mpp)**
+> **[v3.2.0-dev.2](https://github.com/ginDoki19/GinArena-patch/releases/tag/v3.2.0-dev.2)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;68 patches total&nbsp;&nbsp;•&nbsp;&nbsp;**[⬇️ Download patches-3.2.0-dev.2.mpp](https://github.com/ginDoki19/GinArena-patch/releases/download/v3.2.0-dev.2/patches-3.2.0-dev.2.mpp)**
 <details>
 <summary>📦 FCTV33&nbsp;&nbsp;•&nbsp;&nbsp;5 patches</summary>
 <br>
@@ -165,8 +165,8 @@ The bundle summary below describes the last generated release and is refreshed a
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
-| [Google Drive backup through MicroG-RE](#google-drive-backup-through-microg-re) | Enables Daylio Google Drive account sign-in and backup through MicroG-RE 7.6.2. Off by default; requires a Google account in MicroG-RE. |  |
-| [Hide in-app app promotions](#hide-in-app-app-promotions) | Hides Daylio's cross-promotional app banners and BetterHelp corner popup. Independent of Daylio Premium and MicroG-RE patches; on by default. |  |
+| [Google Drive backup through MicroG-RE](#google-drive-backup-through-microg-re) | Enables Daylio Google Drive sign-in and backup through MicroG-RE. Off by default; requires a Google account in MicroG-RE. |  |
+| [Hide in-app app promotions](#hide-in-app-app-promotions) | Hides Daylio app-promotion banners and the BetterHelp corner icon and popup. On by default. |  |
 | [Unlock premium](#unlock-premium) | Unlocks all premium features locally. |  |
 
 </details>

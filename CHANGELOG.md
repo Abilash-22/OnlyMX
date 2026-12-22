@@ -1,3 +1,9 @@
+## [3.2.0-dev.2](https://github.com/ginDoki19/GinArena-patch/compare/v3.2.0-dev.1...v3.2.0-dev.2) (2026-12-22)
+
+### 🐛 Bug Fixes
+
+* **daylio:** clarify patch card descriptions ([6cbaa79](https://github.com/ginDoki19/GinArena-patch/commit/6cbaa7975047f921919ec1e5893ea1351a41f5ab))
+
 ## [3.2.0-dev.1](https://github.com/ginDoki19/GinArena-patch/compare/v3.1.1...v3.2.0-dev.1) (2026-12-22)
 
 ### ✨ New Features

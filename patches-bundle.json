@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-22T07:16:00",
-  "description": "## [3.2.0-dev.1](https://github.com/ginDoki19/GinArena-patch/compare/v3.1.1...v3.2.0-dev.1) (2026-12-22)\n\n### ✨ New Features\n\n* **daylio:** add support for Daylio 1.74.0 ([052ad43](https://github.com/ginDoki19/GinArena-patch/commit/052ad4331c5a1108a15ec04ef739079004fef1b1))",
-  "download_url": "https://github.com/ginDoki19/GinArena-patch/releases/download/v3.2.0-dev.1/patches-3.2.0-dev.1.mpp",
+  "created_at": "2026-12-22T07:47:42",
+  "description": "## [3.2.0-dev.2](https://github.com/ginDoki19/GinArena-patch/compare/v3.2.0-dev.1...v3.2.0-dev.2) (2026-12-22)\n\n### 🐛 Bug Fixes\n\n* **daylio:** clarify patch card descriptions ([6cbaa79](https://github.com/ginDoki19/GinArena-patch/commit/6cbaa7975047f921919ec1e5893ea1351a41f5ab))",
+  "download_url": "https://github.com/ginDoki19/GinArena-patch/releases/download/v3.2.0-dev.2/patches-3.2.0-dev.2.mpp",
   "signature_download_url": "",
-  "version": "3.2.0-dev.1"
+  "version": "3.2.0-dev.2"
 }
