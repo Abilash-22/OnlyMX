@@ -119,7 +119,7 @@ private fun BytecodePatchContext.replaceBody(method: Method, registerCount: Int,
 @Suppress("unused")
 val removeDaylioCrossPromotionAdsPatch = bytecodePatch(
     name = "Hide in-app app promotions",
-    description = "Hides Daylio's cross-promotional app banners and BetterHelp corner popup. Independent of Daylio Premium and MicroG-RE patches; on by default.",
+    description = "Hides Daylio app-promotion banners and the BetterHelp corner icon and popup. On by default.",
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_DAYLIO)

@@ -191,7 +191,7 @@ private fun BytecodePatchContext.stockAvailabilityMethod(): Method {
 @Suppress("unused")
 val daylioMicroGreSupportPatch = bytecodePatch(
     name = "Google Drive backup through MicroG-RE",
-    description = "Enables Daylio Google Drive account sign-in and backup through MicroG-RE 7.6.2. Off by default; requires a Google account in MicroG-RE.",
+    description = "Enables Daylio Google Drive sign-in and backup through MicroG-RE. Off by default; requires a Google account in MicroG-RE.",
     default = false,
 ) {
     compatibleWith(COMPATIBILITY_DAYLIO)
