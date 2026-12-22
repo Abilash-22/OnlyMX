@@ -1,3 +1,9 @@
+## [3.2.0-dev.3](https://github.com/ginDoki19/GinArena-patch/compare/v3.2.0-dev.2...v3.2.0-dev.3) (2026-12-22)
+
+### 🐛 Bug Fixes
+
+* **playz:** refresh PlayZ TV 2.6 patch suite ([cdbc504](https://github.com/ginDoki19/GinArena-patch/commit/cdbc504d9e1c879f347120dd78704601d398a9fa))
+
 ## [3.2.0-dev.2](https://github.com/ginDoki19/GinArena-patch/compare/v3.2.0-dev.1...v3.2.0-dev.2) (2026-12-22)
 
 ### 🐛 Bug Fixes

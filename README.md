@@ -38,7 +38,7 @@
 The bundle summary below describes the last generated release and is refreshed automatically by the release workflow; source changes on this branch can be newer.
 
 <!-- PATCHES_START -->
-> **[v3.2.0-dev.2](https://github.com/ginDoki19/GinArena-patch/releases/tag/v3.2.0-dev.2)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;68 patches total&nbsp;&nbsp;•&nbsp;&nbsp;**[⬇️ Download patches-3.2.0-dev.2.mpp](https://github.com/ginDoki19/GinArena-patch/releases/download/v3.2.0-dev.2/patches-3.2.0-dev.2.mpp)**
+> **[v3.2.0-dev.3](https://github.com/ginDoki19/GinArena-patch/releases/tag/v3.2.0-dev.3)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;68 patches total&nbsp;&nbsp;•&nbsp;&nbsp;**[⬇️ Download patches-3.2.0-dev.3.mpp](https://github.com/ginDoki19/GinArena-patch/releases/download/v3.2.0-dev.3/patches-3.2.0-dev.3.mpp)**
 <details>
 <summary>📦 FCTV33&nbsp;&nbsp;•&nbsp;&nbsp;5 patches</summary>
 <br>
@@ -93,9 +93,9 @@ The bundle summary below describes the last generated release and is refreshed a
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Clear search on navigation](#clear-search-on-navigation) | Closes search before navigating back and clears it when changing screens. |  |
-| [Hide playback controls at stream open](#hide-playback-controls-at-stream-open-playz-tv) | Keeps playback controls hidden when a stream opens or the player switches between embedded and fullscreen. The controls remain available. |  |
+| [Hide playback controls at stream open](#hide-playback-controls-at-stream-open-playz-tv) | Prevents automatic controls from appearing when a stream opens or switches between fullscreen and embedded. Controls remain available on touch or remote input. |  |
 | [Pin favourite categories to the top](#pin-favourite-categories-to-the-top-playz-tv) | Long-press categories to pin, reorder or unpin them. Your order is saved. |  |
-| [Remove ads & restrictions](#remove-ads--restrictions-playz-tv) | Removes ads, promo popups and push notifications, and keeps channels working after patching. | • Remove push notifications |
+| [Remove ads and restrictions](#remove-ads-and-restrictions) | Removes ad prompts, blocking checks, and push notifications while preserving playback and config fetching. | • Remove push notifications |
 
 </details>
 
