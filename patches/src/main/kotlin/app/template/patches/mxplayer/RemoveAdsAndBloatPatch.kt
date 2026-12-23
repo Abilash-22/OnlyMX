@@ -1,14 +1,10 @@
 package app.template.patches.mxplayer
 
-import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.extensions.InstructionExtensions.instructions
-import app.morphe.patcher.extensions.InstructionExtensions.removeInstructions
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.bytecodePatch
 import app.template.patches.shared.Constants.COMPATIBILITY_MX_PLAYER_AD
 import com.android.tools.smali.dexlib2.AccessFlags
-import com.android.tools.smali.dexlib2.Opcode
-import com.android.tools.smali.dexlib2.iface.instruction.OneRegisterInstruction
 import com.android.tools.smali.dexlib2.iface.instruction.ReferenceInstruction
 import com.android.tools.smali.dexlib2.iface.reference.FieldReference
 import com.android.tools.smali.dexlib2.iface.reference.MethodReference
@@ -17,7 +13,7 @@ import com.android.tools.smali.dexlib2.iface.reference.TypeReference
 @Suppress("unused")
 val removeAdsAndBloatPatch = bytecodePatch(
     name = "Remove ads & bloat",
-    description = "Removes ads and online extras like Live TV, Tube, Shorts, and Games for a clean local player.",
+    description = "Removes ads and online extras like Live TV, Tube, Shorts, and Games while keeping Web Series.",
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_MX_PLAYER_AD)
@@ -277,30 +273,30 @@ val removeAdsAndBloatPatch = bytecodePatch(
         }
 
         // =========================================================================
-        // 3. GlobalConfig Pure-Local Mode & Feature Gates
+        // 3. GlobalConfig Web Series Only Mode & Feature Gates
         // =========================================================================
         run {
             val gc = GlobalConfigClinitFingerprint.classDef
 
-            // Pure-local phone mode (`j -> true`, `C = !j -> false`) + Local Music (`B -> true`).
-            // Hardware/TV gates (`h`, `p(Context)`, `k`, `m`, `n`, `r`) remain untouched.
-            gc.returnBoolean(gc.requireMethod("j", "Z", emptyList()), true)
-            gc.returnBoolean(gc.requireMethod("C", "Z", emptyList()), false)
-            gc.returnBoolean(gc.requireMethod("B", "Z", emptyList()), true)
+            // Video-only mode. Names verified against nj9.smali from 3.7.1.
+            gc.returnBoolean(gc.requireMethod("j", "Z", emptyList()), false) // isPureLocalPhone
+            gc.returnBoolean(gc.requireMethod("B", "Z", emptyList()), true) // !isPureLocalPhone
+            gc.returnBoolean(gc.requireMethod("E", "Z", emptyList()), true) // onlineOpen (Video tab)
+            gc.returnBoolean(gc.requireMethod("h", "Z", emptyList()), true) // isIndia
+            gc.returnBoolean(gc.requireMethod("C", "Z", emptyList()), true) // ottDownloadOpen
+            gc.returnBoolean(gc.requireMethod("A", "Z", emptyList()), true) // localmusicOpen
 
             val disabledGates = listOf(
-                "i", // isIndia
-                "q", // isSouthAsiaExIndia (o -> q in 3.7.1; caller set = referral/region flows)
-                "z", // onlineOpen (F -> z in 3.7.1; caller set = OTT entrances/tab config)
-                "y", // liveOpen (Live TV)
-                "A", // mxtubeOpen (MX Tube)
-                "w", // gameOpen (MX Games)
-                "v", // fatafatOpen (Shorts / Fatafat)
-                "E", // upcomingOpen
-                "D", // ottDownloadOpen
-                "t", // bazaarOpen
-                "u", // downloadOpen (social video saver promo)
-                "x", // secondary online tab gate
+                "y", // searchOpen (Search tab)
+                "z", // mxtubeOpen (MXTube tab)
+                "v", // gameOpen (Games tab)
+                "u", // fatafatOpen (Fatafat tab)
+                "x", // liveOpen (Live TV)
+                "D", // upcomingOpen
+                "t", // downloadOpen
+                "s", // bazaarOpen
+                "w", // unused gate, always false
+                "q", // time-based flag
                 "f", // AmazonGameXConfig.enable
                 "l", // isOpenSearchYoutubeTab
             )
@@ -437,45 +433,12 @@ val removeAdsAndBloatPatch = bytecodePatch(
             val skinPackHelperClass = SkinResourcePackCheckFingerprint.classDef
             skinPackHelperClass.returnVoid(SkinResourcePackCheckFingerprint.method)
 
-            // 6b. `GdprUtil.a()Z -> true` (`isNotGDPRRegion()`) + surgical call-site override inside
-            //     `App.attachBaseContext`:
-            //     - Keeping `GdprUtil.a()` `true` globally preserves the 2-line fast path in
-            //       `ActivityWelcomeMX.u7()` (avoiding double `setContentView` splash flash + `sp7.h(true)`
-            //       `FirebaseAnalytics.getInstance` wakeup), skips `w27.e()`'s cold-start `sp7.d(...)`
-            //       call, and returns `false` on line 1 of `sp7.b(...)` in `ActivityScreen.onCreate`.
-            //     - Replacing ONLY the single `invoke-static {}, Lsp7;->a()Z` + `move-result vX` inside
-            //       `App.attachBaseContext` with `const/4 vX, 0x0` still routes `attachBaseContext` into
-            //       the lightweight 7-initializer fast path (skipping `AppsFlyer`, `FacebookSdk`,
-            //       `AccountKit`, `CleverTap`, and `Amazon PlayReady DRM`).
+            // 6b. `GdprUtil.a()Z -> true`. `App.attachBaseContext` is left intact so `AccountKit` and
+            //     `Amazon PlayReady DRM` initialize for Web Series playback.
             val gdprUtilClass = GdprForeignCheckFingerprint.classDef
-            val gdprUtilType = gdprUtilClass.type
-            val gdprMethodName = GdprForeignCheckFingerprint.method.name
             gdprUtilClass.returnBoolean(GdprForeignCheckFingerprint.method, true)
 
-            val attachMethod = AppAttachBaseContextFingerprint.method
-            val attachInsns = attachMethod.instructions.toList()
-            val sp7CallIdx = attachInsns.indexOfFirst { insn ->
-                insn.opcode == Opcode.INVOKE_STATIC &&
-                    ((insn as? ReferenceInstruction)?.reference as? MethodReference)?.let { ref ->
-                        ref.definingClass == gdprUtilType &&
-                            ref.name == gdprMethodName &&
-                            ref.parameterTypes.isEmpty() &&
-                            ref.returnType == "Z"
-                    } == true
-            }
-            if (sp7CallIdx < 0 || sp7CallIdx + 1 >= attachInsns.size || attachInsns[sp7CallIdx + 1].opcode != Opcode.MOVE_RESULT) {
-                throw PatchException("Expected Lsp7;->a()Z + move-result in App.attachBaseContext")
-            }
-            val destReg = (attachInsns[sp7CallIdx + 1] as OneRegisterInstruction).registerA
-            attachMethod.removeInstructions(sp7CallIdx, 2)
-            attachMethod.addInstructions(sp7CallIdx, "const/4 v$destReg, 0x0")
-
-            // 6c. `DefaultMultiTypeViewCache.a(ds4$a)V -> return-void`: stops `ActivityWelcomeMX.g5()` from
-            //     background-inflating 49 disabled OTT streaming card layouts + 10 OTT RecyclerViews and
-            //     posting 59 messages onto the Main UI Looper during launch and folder scrolling, while
-            //     keeping `ds4` and its `LayoutInflater` (`ds4.c`) non-null for `fvc.onCreateViewHolder`.
-            val ottViewCacheClass = OttViewPreinflateEnqueueFingerprint.classDefOrNull
-            ottViewCacheClass?.let { it.returnVoid(OttViewPreinflateEnqueueFingerprint.method) }
+            // 6c. `DefaultMultiTypeViewCache` kept active so OTT streaming cards render.
 
             // 6d. `ANRWatchDog.run()V -> return-void`: skips startup `getHistoricalProcessExitReasons` IPC
             //     and background 3000ms main-thread ping polling.
@@ -493,12 +456,7 @@ val removeAdsAndBloatPatch = bytecodePatch(
                 """.trimIndent(),
             )
 
-            // 6f. Disarm `FeatureMan2` (`rq6.c(Application)V`) network fetch while keeping `FeatureMan1` (`qq6`)
-            //     intact so `pq6.m` remains initialized.
-            val featureMan2Class = FeatureMan2InitFingerprint.classDef
-            featureMan2Class.returnVoid(
-                featureMan2Class.requireMethod("b", "V", listOf("Landroid/app/Application;")),
-            )
+            // 6f. `FeatureMan2` kept active so remote OTT tab and catalog configs load.
 
             // 6g. Disarm `TrackerInitializer`, `App.X()`, `TrackingUtil` (`lvj`) static dispatchers,
             //     and `TrackingConst` (`Ldvj;`) lifecycle callbacks so 6 analytics pipelines
@@ -507,8 +465,7 @@ val removeAdsAndBloatPatch = bytecodePatch(
             //     `onActivityStopped` never blocks the Main Thread on `ActivityManager.getRunningAppProcesses()`.
             val trackerInitClass = TrackerInitializerFingerprint.classDefOrNull
             trackerInitClass?.let { it.returnVoid(TrackerInitializerFingerprint.method) }
-            val mxAppClass = MxAppInitTrackingFingerprint.classDef
-            mxAppClass.returnVoid(MxAppInitTrackingFingerprint.method)
+            // `App.X()` kept intact so online session and OTT tab registration run on startup.
             val trackingUtilClass = TrackingUtilClinitFingerprint.classDef
             trackingUtilClass.methods
                 .filter {
@@ -534,8 +491,6 @@ val removeAdsAndBloatPatch = bytecodePatch(
             inAppPushClass.returnVoid(InAppPushRunFingerprint.method)
             inAppPushClass.returnVoid(inAppPushClass.requireMethod("c", "V", emptyList()))
 
-            val subGroupFetchClass = SubscriptionGroupFetchFingerprint.classDef
-            subGroupFetchClass.returnVoid(SubscriptionGroupFetchFingerprint.method)
 
             val comScoreClass = ComScoreClinitFingerprint.classDef
             ComScoreClinitFingerprint.method.appendBeforeReturnVoid(
@@ -582,7 +537,6 @@ val removeAdsAndBloatPatch = bytecodePatch(
                 "Lcom/mxtech/videoplayer/ad/online/theme/ui/ThemeListViewModel\$",
                 "Lcom/mxtech/videoplayer/ad/push/a\$",
                 "Lcom/mxtech/videoplayer/ad/subscriptions/ui/GetGroupDetailsWithCache\$",
-                ottViewCacheClass?.type?.dropLast(1)?.plus("\$"),
                 anrWatchDogClass?.type?.dropLast(1)?.plus("\$"),
                 "${trackingUtilClass.type.dropLast(1)}\$",
                 "${comScoreClass.type.dropLast(1)}\$",
