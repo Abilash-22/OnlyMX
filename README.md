@@ -38,7 +38,7 @@
 The bundle summary below describes the last generated release and is refreshed automatically by the release workflow; source changes on this branch can be newer.
 
 <!-- PATCHES_START -->
-> **[v3.2.0](https://github.com/ginDoki19/GinArena-patch/releases/tag/v3.2.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;68 patches total&nbsp;&nbsp;•&nbsp;&nbsp;**[⬇️ Download patches-3.2.0.mpp](https://github.com/ginDoki19/GinArena-patch/releases/download/v3.2.0/patches-3.2.0.mpp)**
+> **[v3.2.0](https://github.com/Abilash-22/OnlyMX/releases/tag/v3.2.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;68 patches total&nbsp;&nbsp;•&nbsp;&nbsp;**[⬇️ Download patches-3.2.0.mpp](https://github.com/Abilash-22/OnlyMX/releases/download/v3.2.0/patches-3.2.0.mpp)**
 <details>
 <summary>📦 FCTV33&nbsp;&nbsp;•&nbsp;&nbsp;5 patches</summary>
 <br>
@@ -75,7 +75,7 @@ The bundle summary below describes the last generated release and is refreshed a
 | [Bring back online subtitle](#bring-back-online-subtitle) | Brings back both stock online-subtitle entries that MX hides at runtime: the player-menu "Search" item and the Subtitle panel's "Online subtitles" header link. Both open the built-in OpenSubtitles search for the video being played. |  |
 | [Custom codec](#custom-codec) | Bundles an MX Player custom codec; official v3.1.0_r1 codecs are verified. | • Custom codec file<br>• Allow unverified codecs |
 | [Immersive playback](#immersive-playback) | Keeps the notification and navigation bars hidden during playback — a tap only shows the playback controls — with a compact single-line scrolling (marquee) title. |  |
-| [Remove ads & bloat](#remove-ads--bloat) | Removes ads and online extras like Live TV, Tube, Shorts, and Games for a clean local player. |  |
+| [Remove ads & bloat](#remove-ads--bloat) | Removes ads and online extras like Live TV, Tube, Shorts, and Games while keeping Web Series. |  |
 | [Remove bottom navigation bar](#remove-bottom-navigation-bar) | Removes the bottom navigation bar and moves Me to the top-right corner. |  |
 
 </details>
